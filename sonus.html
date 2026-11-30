@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SONUS DECK OS Preview 3 | Black Eclipse Software</title>
+  <meta name="description" content="See the SONUS DECK OS Preview 3 status, verified Steam Deck LCD capabilities, current limitations and plans for a community-driven open-source ecosystem.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0b0c11">
+  <link rel="canonical" href="https://prestodaproducer-commits.github.io/sonus.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Black Eclipse Software">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://prestodaproducer-commits.github.io/sonus.html">
+  <meta property="og:title" content="SONUS DECK OS Preview 3 | Black Eclipse Software">
+  <meta property="og:description" content="See the SONUS DECK OS Preview 3 status, verified Steam Deck LCD capabilities, current limitations and plans for a community-driven open-source ecosystem.">
+  <meta property="og:image" content="https://prestodaproducer-commits.github.io/assets/sonus-preview3-kit.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="SONUS DECK OS Preview 3 Kit Generator on Steam Deck LCD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SONUS DECK OS Preview 3 | Black Eclipse Software">
+  <meta name="twitter:description" content="See the SONUS DECK OS Preview 3 status, verified Steam Deck LCD capabilities, current limitations and plans for a community-driven open-source ecosystem.">
+  <meta name="twitter:image" content="https://prestodaproducer-commits.github.io/assets/sonus-preview3-kit.png">
+  <meta name="twitter:image:alt" content="SONUS DECK OS Preview 3 Kit Generator on Steam Deck LCD">
+  <link rel="icon" type="image/png" href="assets/black-eclipse-avatar.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="assets/black-eclipse-avatar.png" alt="" width="44" height="44">Black Eclipse Software</a>
+      <nav aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="sonus.html" aria-current="page">SONUS DECK OS</a>
+        <a href="support.html">Beta & support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">Closed beta qualification · 1.1.0-preview.3</p>
+        <h1 class="product-title"><img src="assets/sonus-wordmark.png" width="1674" height="360" alt="SONUS DECK OS"></h1>
+        <p class="tagline">Your Portable Production Studio</p>
+        <p class="lede">Bring Windows DAWs, instruments and sample tools together on Steam Deck LCD. SONUS runs on Windows 11 and leaves Steam Deck hardware firmware untouched.</p>
+        <a class="button" href="#status">See what’s been verified</a>
+      </div>
+      <figure>
+        <a class="image-link" href="assets/sonus-preview3-home.png"><img src="assets/sonus-preview3-home.png" alt="SONUS Preview 3 Home with handheld navigation, keyboard and Desktop Mode controls" width="1280" height="800" fetchpriority="high"></a>
+        <figcaption>Preview 3 Home during device discovery, captured with an isolated test profile.</figcaption>
+      </figure>
+    </section>
+    <nav class="wrap section-nav" aria-label="On this page"><a href="#status">Qualification</a><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#roadmap">Roadmap</a></nav>
+    <section class="wrap section" id="status">
+      <p class="eyebrow">Updated <time datetime="2026-11-30">November 30, 2026</time></p>
+      <h2>Preview 3 qualification</h2>
+      <p class="section-intro">The Preview 3 launcher is deployed on the reference Steam Deck LCD. The full handheld sign-in installer is staged privately for fresh-install testing.</p>
+      <div class="cards">
+        <article class="card"><p class="state confirmed">Physical pass · Preview 1</p><h3>Standalone use</h3><p>All three normal shutdowns reached Windows on the first power-on after Fast Startup was disabled. Touch-only PIN entry and tap-away recovery, fullscreen launch, Restart, sign-out and Desktop Mode return passed without peripherals.</p></article>
+        <article class="card"><p class="state verified">Automated pass · Preview 3</p><h3>Launcher and workflow checks</h3><p>The existing task opened a visible fullscreen window at 1280 × 800. Fifteen isolated Desktop Mode returns passed. Package integrity, isolated update, repair, exact rollback, sample workflows and local diagnostics passed their fixtures.</p></article>
+        <article class="card"><p class="state pending">Physical checks pending</p><h3>Sign-in and fresh installation</h3><p>Automatic PIN keyboard refocus remains unconfirmed. Preview 3 foreground at physical sign-in, post-Windows-update behavior, USB boot and independent recovery remain open. The intermittent Desktop Mode return was reproduced in an isolated regression and remains open on the deployed build.</p></article>
+        <article class="card"><p class="state pending">Hardware checks pending</p><h3>Audio, MIDI and peripherals</h3><p>A short silent 48 kHz shared WASAPI run passed. Sustained audible playback, ASIO4ALL, FlexASIO, manufacturer ASIO, USB and wireless MIDI, controllers and docking need hardware qualification.</p></article>
+      </div>
+    </section>
+    <section class="wrap section" id="features">
+      <h2>What’s in the preview</h2>
+      <div class="cards">
+        <article class="card"><h3>Home and Desktop Mode</h3><p>Pin shortcuts to apps, projects and instruments. Open the Windows desktop and return to the resident SONUS window in Preview 3. The in-session touch keyboard is available from the header.</p></article>
+        <article class="card"><h3>Sample Library Manager and Sample Lab</h3><p>Index, search, audition and relink files. Chop, crop, warp and export supported PCM WAV in Sample Lab while preserving the original file. Some formats and edit operations have narrower support.</p></article>
+        <article class="card"><h3>Random Drum Kit Generator</h3><p>Generate repeatable kits from indexed samples, lock pads and recall MIDI mappings. Automated tests cover portable kits and WAV, SFZ and MIDI export. Each DAW or sampler needs its own import and playback check.</p></article>
+        <article class="card"><h3>FM-1 software emulation</h3><p>Launch compatible FM-1 instruments with separate virtual flash state. Felucca 1.8.4 passed scoped scaling and state checks and reported two underruns in a short automated run. Compatibility varies by instrument version.</p></article>
+        <article class="card"><h3>Audio, MIDI and performance</h3><p>Discover Windows audio endpoints and MIDI ports, save audio and MIDI profiles, and assign supported controls. Device registration and saved mappings have separate listening, routing and latency gates.</p></article>
+        <article class="card"><h3>DAW, VST and setup</h3><p>Find installed software and scan configured plugin locations. Install Center points to vendor sources. Guided setup, managed repair and rollback, and local feedback bundles are available within the private qualification scope.</p></article>
+      </div>
+    </section>
+    <section class="wrap section" id="screenshots">
+      <h2>Preview 3 screenshots</h2>
+      <p class="section-intro">Captured from the verified Preview 3 launcher at 1280 × 800 on the reference Deck with an isolated test profile.</p>
+      <div class="gallery">
+        <figure><a class="image-link" href="assets/sonus-preview3-kit.png"><img src="assets/sonus-preview3-kit.png" alt="Kit Generator showing an untitled 16-pad bank and MIDI assignment" width="1280" height="800" loading="lazy"></a><figcaption>Kit Generator with a blank pad bank.</figcaption></figure>
+        <figure><a class="image-link" href="assets/sonus-preview3-about.png"><img src="assets/sonus-preview3-about.png" alt="SONUS About screen showing version 1.1.0-preview.3" width="1280" height="800" loading="lazy"></a><figcaption>About screen showing the qualification build.</figcaption></figure>
+      </div>
+    </section>
+    <section class="wrap section" id="roadmap">
+      <p class="eyebrow">Planned</p>
+      <h2>Development roadmap</h2>
+      <div class="cards">
+        <article class="card"><h3>Guided install and recovery</h3><p>Qualify USB preparation and boot, first-run setup, dependency acquisition, and update, repair and rollback on a spare Deck.</p></article>
+        <article class="card"><h3>Production and controller compatibility</h3><p>Test sustained DAW sessions, supported ASIO paths, USB, Bluetooth, network and virtual MIDI, FM-1 MIDI Learn, external displays and destination imports.</p></article>
+        <article class="card"><h3>Community-driven open-source development</h3><p>Plan an audited, mod-friendly source release inspired by the collaborative FM-1 community. Goals include reproducible builds, beginner contributor guides, themes and a documented extension SDK. Black Eclipse Software will control its official releases and branding. Source availability and license choice are pending founder approval.</p></article>
+      </div>
+      <a class="action-link" href="support.html#beta">Read about closed beta testing</a>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <span>Black Eclipse Software</span>
+    <nav aria-label="Footer"><a href="support.html#privacy">Privacy</a><a href="support.html#licensing">Licensing</a><a href="support.html#contact">Contact</a><a href="https://github.com/prestodaproducer-commits">GitHub</a></nav>
+  </footer>
+</body>
+</html>
