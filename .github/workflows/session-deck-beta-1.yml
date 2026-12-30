@@ -1,0 +1,29 @@
+name: Publish Session Deck Beta 1
+on:
+  push:
+    branches: ['release/session-deck-v1.1.0-beta.1']
+permissions:
+  contents: write
+jobs:
+  prerelease:
+    if: github.event.created && github.repository == 'prestodaproducer-commits/prestodaproducer-commits.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify approved files and publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in Session-Deck-Beta-1.zip SHA256SUMS.txt Announcement.md; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=$GITHUB_SHA" > "$file"
+          done
+          echo '43E9220D983F46A4BE35A7405A86B4FE96048D0F5F0066E3633F68D4C165BE21  Session-Deck-Beta-1.zip' | sha256sum -c -
+          echo '6E2A51599C828CCF69F8305527FF99E2B971FDD95D7F003E278E6BB61F65A509  SHA256SUMS.txt' | sha256sum -c -
+          echo '961E18DD9D00EDF9755796E332BE3F9169A471520620E2C540B6C6E51A990620  Announcement.md' | sha256sum -c -
+          test "$(gh api "repos/$GH_REPO/git/matching-refs/tags/session-deck-v1.1.0-beta.1" --jq 'length')" = 0
+          gh release create session-deck-v1.1.0-beta.1 Session-Deck-Beta-1.zip SHA256SUMS.txt \
+            --prerelease --latest=false --target a7095f58e9fcaa011fe52303af76ad3572ed8d03 \
+            --title 'Session Deck Beta 1 · 1.1.0-beta.1' --notes-file Announcement.md
