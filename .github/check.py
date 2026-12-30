@@ -31,3 +31,29 @@ for page, href in links:
         assert url.fragment in ids[target], (page, href)
 assert Path('Session-Deck-Manual.pdf').read_bytes().startswith(b'%PDF-')
 print(len(ids), 'pages checked')
+
+# Static Pages is generated from the independently verified release receipt.
+# Check the actual download control and the published digests on every change.
+import json, re
+release = json.loads(Path('release.json').read_text(encoding='utf-8'))
+tag = release['tag']
+assert tag == 'v' + release['version'] and re.fullmatch(r'v\d+\.\d+\.\d+(?:-beta\.\d+)?', tag)
+assert re.fullmatch('[0-9a-f]{40}', release['revision'])
+repo = 'https://github.com/prestodaproducer-commits/session-deck/releases/'
+assert release['release'] == repo + 'tag/' + tag
+assets = repo + 'download/' + tag + '/'
+assert release['download'].startswith(assets + 'Session-Deck-') and release['download'].endswith('.zip')
+assert release['checksums'] == assets + 'SHA256SUMS.txt'
+for name in ['index.html','session-deck.html','install.html','support.html','modding.html',
+             'manual.html','MANUAL.md','changelog.html','CHANGELOG.md','ReleaseNotes.md']:
+    page = Path(name).read_text(encoding='utf-8')
+    assert release['version'] in page, name
+    if name in ('install.html','manual.html','MANUAL.md','ReleaseNotes.md'):
+        for key in ['download','checksums','sha256','installerSha256']:
+            assert release[key] in page, (name,key)
+        if name == 'install.html':
+            button = page.split('id="download"',1)[1].split('</section>',1)[0]
+            assert 'class="primary" href="' + release['download'] + '"' in button
+for field in ['sha256','installerSha256']:
+    assert re.fullmatch('[A-F0-9]{64}',release[field])
+print('Release metadata consistent', tag)

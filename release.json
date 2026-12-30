@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0-beta.2",
+  "tag": "v1.1.0-beta.2",
+  "revision": "9c3187eda212687e4c8e43f639ea2bd26e0aa3e2",
+  "date": "2026-12-30",
+  "release": "https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.2",
+  "download": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.2/Session-Deck-Beta-2.zip",
+  "checksums": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.2/SHA256SUMS.txt",
+  "notes": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.2/RELEASE-NOTES.md",
+  "sha256": "A60143F2F963B648E6B2BD21A7CAD042C73BEA116AB4DF234F512E7887CE2BFA",
+  "installerSha256": "ED7EBE28AC1BB6B24C1732A8CB41C34FFC5385A3D11FC600E02EDEF78837A30E"
+}
