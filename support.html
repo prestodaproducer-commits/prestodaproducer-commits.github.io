@@ -22,14 +22,14 @@
   <meta name="twitter:description" content="Check known issues, hardware compatibility, recovery options, licensing and how to report a Session Deck Beta 1 issue.">
   <meta name="twitter:image" content="https://prestodaproducer-commits.github.io/assets/session-deck-chop.png">
   <link rel="icon" type="image/png" href="assets/black-eclipse-avatar.png">
-  <link rel="stylesheet" href="style.css?v=beta1">
+  <link rel="stylesheet" href="style.css?v=guide1">
   <script defer src="site.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header><div class="wrap bar">
     <a class="brand" href="./"><img src="assets/black-eclipse-avatar.png" alt="" width="56" height="56">Black Eclipse Software</a>
-    <nav aria-label="Main navigation"><a href="./">Session Deck</a><a href="install.html">Installation</a><a href="support.html#limitations">Beta limitations</a><a href="support.html#contact">Support</a></nav>
+    <nav aria-label="Main navigation"><a href="session-deck.html">Session Deck</a><a href="install.html">Get started</a><a href="manual.html">Manual</a><a href="changelog.html">History</a><a href="support.html" aria-current="page">Support</a></nav>
     <a class="release" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/tag/session-deck-v1.1.0-beta.1">GitHub Release <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
   </div></header>
   <main id="main" tabindex="-1">
@@ -40,7 +40,7 @@
       <div class="links"><a href="install.html">Install guide</a><a href="#limitations">Limitations</a><a href="#recovery">Recovery</a><a href="#contact">Report an issue</a></div>
       <section id="limitations">
         <p class="eyebrow" id="beta">Public beta</p><h2>Beta limitations</h2>
-        <p>All 17 automated stages passed within their tested scope. Formal passes cover <strong>223 of 310 functional requirements</strong> and <strong>2 of 19 physical cases</strong>. The remaining cases are partially verified or blocked. These results do not establish production certification.</p>
+        <p>All 17 automated stages passed within their tested scope. Formal passes cover <strong>223 of 310 functional requirements</strong> and <strong>2 of 19 physical cases</strong>. The remaining cases are partially verified or blocked. Production certification is on HOLD. The production updater is disabled. The installer is unsigned.</p>
         <ul>
           <li><strong>Hardware and controls.</strong> The reference device is Steam Deck LCD. OLED, touch accuracy, keyboard clearance, controller repeat, Windows scaling, sleep, docking and external displays need broader testing. The on-screen keyboard can cover fields.</li>
           <li><strong>Audio and MIDI.</strong> External interfaces, ASIO configurations, exclusive audio, sustained monitoring and playback, capture latency and MIDI disconnects depend on your setup. Finish takes before disconnecting gear. An interrupted take can lose audio.</li>
@@ -49,7 +49,7 @@
           <li><strong>Setup.</strong> The installer is unsigned. <a href="install.html#verify">Verify both hashes</a> before running it. Older system tools can supply catalogs. Run one Beta 1 instance at a time. About may say “Controlled beta” and some settings describe earlier installations.</li>
         </ul>
       </section>
-      <section id="recovery"><h2 id="installation">Installation and recovery</h2>
+      <section id="help"><h2>Manual and troubleshooting</h2><p class="links"><a class="" href="manual.html#start">Windows preparation</a><a class="" href="manual.html#home">User guide</a><a class="" href="manual.html#lab">Sample Lab</a><a class="" href="manual.html#steamos">Restore SteamOS</a></p><p class="links"><a href="Session-Deck-Manual.pdf" download>Download PDF</a><a href="manual.html" download="Session-Deck-Manual.html">Save offline HTML</a><a class="" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/blob/main/MANUAL.md">Markdown</a></p><p>For driver problems, scaling, input, ASIO, MIDI, USB, external drives, missing programs or an empty index, start with <a href="manual.html#help">troubleshooting</a>. See <a href="manual.html#limits">known issues</a> and <a href="changelog.html">release history</a>.</p></section><section id="recovery"><h2 id="installation">Installation and recovery</h2>
         <p>For a first installation, use the <a href="install.html">step-by-step setup guide</a>. The offline manual ships in the ZIP.</p>
         <p>Save takes and projects, then close Session Deck. Back up <code>%LOCALAPPDATA%\SessionDeck-Beta1-Public\Data</code> as a whole, plus external audio and project folders. Verify your copies before changing anything.</p>
         <p>Run the matching installer again. <strong>Repair Beta 1</strong> restores missing files and refuses to overwrite changed files. <strong>Remove Beta 1</strong> removes matching program files and shortcuts while keeping data and edited files. Keep the verified ZIP for reinstallation. Updates are manual.</p>
@@ -60,14 +60,14 @@
         <details><summary>Do I need to download Sample Lab separately?</summary><p>No. Open Sample Lab from Home. Bring your own audio and follow the <a href="install.html#quick-start">quick start</a>.</p></details>
         <details><summary>Why is my library empty?</summary><p>Setup does not import earlier settings or a sample index. Add a local folder, refresh the index and clear any search or filters. The sample editor expects integer PCM WAV audio.</p></details>
       </section>
-      <section id="contact"><h2>Report an issue</h2>
+      <section id="contact"><h2>Report an issue</h2><div class="actions"><a class="primary" href="https://github.com/prestodaproducer-commits/session-deck/issues/new?template=bug_report.yml">Report a bug</a><a class="secondary" href="https://github.com/prestodaproducer-commits/session-deck/issues/new?template=feature_request.yml">Request a feature</a></div><p class="links"><a class="" href="https://github.com/prestodaproducer-commits/session-deck/issues">Community issues</a><a class="" href="modding.html">Modding</a><a class="" href="https://github.com/prestodaproducer-commits/session-deck/blob/main/SECURITY.md">Security policy</a></p><p>Use Issues for public help, ideas and customization questions. For security concerns, email the publisher privately. Never post personal details, private samples, license keys or unreviewed logs.</p>
         <p>Email your Windows build, Deck model, audio and MIDI devices, steps to reproduce, expected result and what happened. Include any workaround you found.</p>
         <p><strong>Quick settings → Beta Feedback &amp; Diagnostics</strong> saves a report locally. Review it before sharing. Remove names, private paths, device identifiers, credentials, personal projects and licensed content.</p>
         <a class="inline" href="mailto:blackeclipsesoftware@gmail.com?subject=Session%20Deck%20Beta%201">blackeclipsesoftware@gmail.com <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
       </section>
       <section id="licensing"><h2>License and third-party software</h2>
-        <p>Black Eclipse Software LLC offers a free proprietary license to evaluate Session Deck Beta 1 on devices you control. Read <strong>LICENSE.txt</strong> before installing. Share the <a href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/tag/session-deck-v1.1.0-beta.1">official release link</a>. Redistribution of proprietary components requires written permission.</p>
-        <p>NAudio and Microsoft.Win32.Registry retain their MIT licenses. See <strong>Documentation/ThirdPartyNotices.md</strong> and the accompanying license files. Install and license your other music software, drivers, firmware and audio separately.</p>
+        <p>Session Deck and Sample Lab software are available under MIT. The <a href="license.html">transition notice</a> supersedes the original terms for eligible code. Retain copyright and permission notices. <a href="branding.html">Official branding</a> remains reserved.</p>
+        <p>NAudio and Microsoft.Win32.Registry retain their MIT licenses. See <a href="https://github.com/prestodaproducer-commits/session-deck/blob/main/THIRD_PARTY_NOTICES.md">third-party notices</a> and the accompanying license files. Install and license your other music software, drivers, firmware and audio separately.</p>
         <p>Session Deck is an independent product. Valve, Microsoft, Ableton, Native Instruments, Akai and other vendors do not sponsor or endorse it.</p>
       </section>
       <section id="privacy"><h2>Privacy</h2>
@@ -78,7 +78,7 @@
   </main>
   <footer><div class="wrap bar">
     <span>Copyright © 2026 Black Eclipse Software LLC. All rights reserved.</span>
-    <nav aria-label="Footer"><a href="support.html#licensing">License</a><a href="support.html#privacy">Privacy</a><a href="support.html#contact">Contact</a><a href="https://github.com/prestodaproducer-commits">GitHub</a></nav>
+    <nav aria-label="Footer"><a href="modding.html">Modding</a><a href="support.html#licensing">License</a><a href="support.html#privacy">Privacy</a><a href="support.html#contact">Contact</a><a href="https://github.com/prestodaproducer-commits">GitHub</a></nav>
   </div></footer>
 </body>
 </html>

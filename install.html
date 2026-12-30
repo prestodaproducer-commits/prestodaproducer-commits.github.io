@@ -22,14 +22,14 @@
   <meta name="twitter:description" content="Verify the ZIP and unsigned installer, install Session Deck on Windows 11 x64 and start your first Sample Lab session.">
   <meta name="twitter:image" content="https://prestodaproducer-commits.github.io/assets/session-deck-chop.png">
   <link rel="icon" type="image/png" href="assets/black-eclipse-avatar.png">
-  <link rel="stylesheet" href="style.css?v=beta1">
+  <link rel="stylesheet" href="style.css?v=guide1">
   <script defer src="site.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header><div class="wrap bar">
     <a class="brand" href="./"><img src="assets/black-eclipse-avatar.png" alt="" width="56" height="56">Black Eclipse Software</a>
-    <nav aria-label="Main navigation"><a href="./">Session Deck</a><a href="install.html" aria-current="page">Installation</a><a href="support.html#limitations">Beta limitations</a><a href="support.html#contact">Support</a></nav>
+    <nav aria-label="Main navigation"><a href="session-deck.html">Session Deck</a><a href="install.html" aria-current="page">Get started</a><a href="manual.html">Manual</a><a href="changelog.html">History</a><a href="support.html">Support</a></nav>
     <a class="release" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/tag/session-deck-v1.1.0-beta.1">GitHub Release <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
   </div></header>
   <main id="main" tabindex="-1">
@@ -37,14 +37,15 @@
       <div class="kicker"><img class="mark" alt="" width="42" height="42" src="assets/session-deck-waveform.png">Session Deck Beta 1</div>
       <h1>Install Session Deck</h1>
       <p class="lead">One installer includes Sample Lab, an offline manual and repair tools. Keep the installer for removal or recovery.</p>
-      <div class="actions"><a class="primary" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/download/session-deck-v1.1.0-beta.1/Session-Deck-Beta-1.zip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download Beta 1</a><a class="secondary" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/download/session-deck-v1.1.0-beta.1/SHA256SUMS.txt">SHA256SUMS.txt <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
-      <p class="meta">v1.1.0-beta.1 <b>·</b> Windows 11 x64 <b>·</b> Free proprietary beta</p>
-      <aside><strong>Unsigned installer</strong><p>Windows SmartScreen may warn you or show an unknown publisher. Leave Defender, SmartScreen and other protections enabled. Stop if either hash differs, Windows blocks setup, security software reports a threat or you cannot verify the source.</p></aside>
-      <section id="requirements"><h2>What you need</h2>
+      <aside class="risk"><strong>IMPORTANT — READ BEFORE INSTALLING</strong><p>Session Deck requires a separately installed copy of Windows.</p><p>Replacing SteamOS with Windows through a clean installation can erase your Steam Deck&#x27;s existing operating system, installed games, settings, local game saves and personal files.</p><p>Back up all important data before continuing.</p><p>Windows, SteamOS, drivers, firmware, DAWs, plugins and other third-party software are not included with Session Deck.</p><p>Session Deck itself does not format drives or install operating systems.</p><p>You can restore SteamOS using Valve&#x27;s official recovery tools, but restoring SteamOS may also erase your Windows installation and associated data.</p><p>Check your backup before deleting partitions. Disconnect extra drives. The wrong choice can erase unrelated storage and recovery partitions. Cloud saves can be incomplete.</p></aside><p class="links"><a class="" href="#download">I have Windows</a><a class="" href="manual.html#start">I use SteamOS</a><a class="" href="manual.html#steamos">Restore SteamOS</a></p><section id="requirements"><h2>What you need</h2>
         <p>Use a Steam Deck LCD with Windows 11 x64, working drivers, .NET Framework 4.8 or compatible 4.8.x, Windows SQLite and desktop shortcut support. Native SteamOS is unsupported.</p>
         <p>Use a standard Windows account with writable local AppData, Start menu and Desktop folders. Allow 10 MB for setup plus room for downloads, audio, projects, backups and external tools.</p>
         <p>Back up important work and read the <a href="support.html#limitations">beta limitations</a>. Setup leaves sign-in, wallpaper and earlier installations alone.</p></section>
-      <section id="verify"><p class="eyebrow">Step 01</p><h2>Check the ZIP</h2>
+      <p>Windows, SteamOS, firmware, drivers and third-party apps are separate. Check Microsoft eligibility first, including the display requirement. The Deck’s screen is smaller. For a clean installation, verify a backup, prepare recovery media, use official Windows media and get the correct Valve drivers.</p><p class="links"><a class="" href="manual.html#start">Windows preparation</a><a class="" href="manual.html#home">User guide</a><a class="" href="manual.html#lab">Sample Lab</a><a class="" href="manual.html#steamos">Restore SteamOS</a></p><p class="links"><a href="Session-Deck-Manual.pdf" download>Download PDF</a><a href="manual.html" download="Session-Deck-Manual.html">Save offline HTML</a><a class="" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/blob/main/MANUAL.md">Markdown</a></p>
+<aside><strong>License update</strong><p>The <a href="license.html">MIT announcement</a> supersedes the older terms in this unchanged ZIP for eligible software. Official artwork remains reserved. Choose <a href="modding.html">source and build tools</a> for community development.</p></aside><section id="download"><h2>Already running Windows?</h2><p>Direct download for users who have checked the prerequisites and backed up. No account required.</p><div class="actions"><a class="primary" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/download/session-deck-v1.1.0-beta.1/Session-Deck-Beta-1.zip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download Beta 1</a><a class="secondary" href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/download/session-deck-v1.1.0-beta.1/SHA256SUMS.txt">SHA256SUMS.txt <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+      <p class="meta">v1.1.0-beta.1 <b>·</b> Windows 11 x64 <b>·</b> Free public beta · MIT</p>
+      <aside><strong>Unsigned installer</strong><p>Windows SmartScreen may warn you or show an unknown publisher. For an unknown publisher or any concern, stop and contact <a href="support.html#contact">support</a>. Leave Defender, SmartScreen and other protections enabled. Stop if either hash differs, Windows blocks setup, security software reports a threat or you cannot verify the source.</p></aside>
+      </section><section id="verify"><p class="eyebrow">Step 01</p><h2>Check the ZIP</h2>
         <p>Get <strong>Session-Deck-Beta-1.zip</strong> and <strong>SHA256SUMS.txt</strong> from the <a href="https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/tag/session-deck-v1.1.0-beta.1">official GitHub release</a>. Choose the named ZIP under Assets. GitHub’s automatic source archives contain the website.</p>
         <p>Open PowerShell in the download folder and run this command. Compare all 64 characters of the result with the ZIP entry in the official checksum list.</p>
         <div class="check"><div><code>Get-FileHash -Algorithm SHA256 -LiteralPath '.\Session-Deck-Beta-1.zip'</code><button hidden type="button" aria-label="Copy PowerShell command">Copy</button></div><p>Expected SHA-256</p><code>43E9220D983F46A4BE35A7405A86B4FE96048D0F5F0066E3633F68D4C165BE21</code></div>
@@ -54,20 +55,20 @@
         <div class="check"><div><code>Get-FileHash -Algorithm SHA256 -LiteralPath '.\Installer\Session-Deck-Beta-1-Setup.exe'</code><button hidden type="button" aria-label="Copy PowerShell command">Copy</button></div><p>Expected SHA-256</p><code>AE40ECB451B6FE17EC6A6242C20A695244444C434E1B268CE972756803723234</code></div>
       </section>
       <section><p class="eyebrow">Step 03</p><h2>Run setup</h2>
-        <p>Only continue if you accept the license, both hashes match and no security tool blocks the file or reports a threat. Close all instances of Beta 1. Open <strong>Installer → Session-Deck-Beta-1-Setup.exe</strong> and choose <strong>Install Beta 1</strong>. Setup runs under your Windows account without administrator privileges.</p>
+        <p>Only continue if publisher concerns are resolved, both hashes match and no security tool blocks the file or reports a threat. Close all instances of Beta 1. Open <strong>Installer → Session-Deck-Beta-1-Setup.exe</strong> and choose <strong>Install Beta 1</strong>. Setup runs under your Windows account without administrator privileges.</p>
         <p>Open <strong>Session Deck Beta 1 (Public)</strong> from Start. The desktop shortcut brings you back to the launcher. Automatic updates are disabled.</p>
       </section>
       <section id="quick-start"><p class="eyebrow">First session</p><h2>Try a WAV in Sample Lab</h2>
         <p>The library starts empty. In <strong>Sample Lab → Library → Library locations → Add folder(s)</strong>, browse to your own audio folder, keep it read-only and refresh the index.</p>
         <p>Start at low volume. Select a short PCM WAV, audition it in Sample Editor, then open Chop and add markers. Choose <strong>Assign all slices</strong> and try the pads in Sampler. Save your project with <strong>Projects → Save As</strong>.</p>
-        <p>For the full manual, open <strong>Documentation/Guide.html</strong> in the extracted ZIP or <strong>Settings → About &amp; version → User manual</strong> in the app.</p>
+        <p>For the original in-app guide, open <strong>Documentation/Guide.html</strong> in the extracted ZIP or <strong>Settings → About &amp; version → User manual</strong> in the app.</p>
         <a class="inline" href="support.html#recovery">Backup, repair and removal <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </section>
     </div>
   </main>
   <footer><div class="wrap bar">
     <span>Copyright © 2026 Black Eclipse Software LLC. All rights reserved.</span>
-    <nav aria-label="Footer"><a href="support.html#licensing">License</a><a href="support.html#privacy">Privacy</a><a href="support.html#contact">Contact</a><a href="https://github.com/prestodaproducer-commits">GitHub</a></nav>
+    <nav aria-label="Footer"><a href="modding.html">Modding</a><a href="support.html#licensing">License</a><a href="support.html#privacy">Privacy</a><a href="support.html#contact">Contact</a><a href="https://github.com/prestodaproducer-commits">GitHub</a></nav>
   </div></footer>
 </body>
 </html>

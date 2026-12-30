@@ -1,0 +1,32 @@
+name: Update Beta 1 release notes
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/transition.yml']
+permissions:
+  contents: write
+jobs:
+  announce:
+    if: github.repository == 'prestodaproducer-commits/prestodaproducer-commits.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Change only the description of the preserved prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          endpoint = "repos/{owner}/{repo}/releases/503960963"
+          release = json.loads(subprocess.check_output(["gh","api",endpoint]))
+          assert release["tag_name"] == "session-deck-v1.1.0-beta.1"
+          body = release["body"].replace("\r","").strip()
+          notes = Path("ReleaseNotes.md").read_text().strip()
+          if body != notes:
+              assert hashlib.sha256(body.encode()).hexdigest() == "fd59b54628494452eed9246fd33ff1fe47139e4041c32213bea77c4b11ffab9b"
+              subprocess.run(["gh","api","-X","PATCH",endpoint,"--input","-","--silent"],input=json.dumps({"body":notes}).encode(),check=True)
+          PY
