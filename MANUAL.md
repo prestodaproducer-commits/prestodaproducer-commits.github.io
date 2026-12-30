@@ -1,8 +1,8 @@
-# Session Deck Beta 2
+# Session Deck Beta 3
 
 ![Session Deck Amber Showcase — promotional artwork by Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-amber-showcase.jpg)
 
-Installation, user and developer manual · 1.1.0-beta.2 · 30 December 2026
+Installation, user and developer manual · 1.1.0-beta.3 · 30 December 2026
 
 Black Eclipse Software LLC · Steam Deck LCD / Windows 11 x64
 
@@ -11,7 +11,7 @@ Black Eclipse Software LLC · Steam Deck LCD / Windows 11 x64
 - [C · Make Windows installation media](https://prestodaproducer-commits.github.io/manual.html#media)
 - [D · Install Windows only if needed](https://prestodaproducer-commits.github.io/manual.html#windows)
 - [E · Get the correct drivers](https://prestodaproducer-commits.github.io/manual.html#drivers)
-- [F · Install Session Deck Beta 2](https://prestodaproducer-commits.github.io/manual.html#install)
+- [F · Install Session Deck Beta 3](https://prestodaproducer-commits.github.io/manual.html#install)
 - [G · Add your own music tools](https://prestodaproducer-commits.github.io/manual.html#tools)
 - [H · Home and applications](https://prestodaproducer-commits.github.io/manual.html#home)
 - [I · Sample Lab](https://prestodaproducer-commits.github.io/manual.html#lab)
@@ -49,7 +49,7 @@ Session Deck is a Windows interface for organizing production tools on Steam Dec
 
 ### Check eligibility first
 
-Beta 2 targets Steam Deck LCD, Windows 11 x64, 16 GB RAM and 1280 × 800. OLED and other PCs lack equivalent qualification. Native SteamOS, ARM and 32-bit Windows fall outside scope. Check the original order or case model against [Valve hardware listings](https://help.steampowered.com/en/faqs/view/3D15-B320-C20E-BACD). Confirm LCD or OLED before choosing any drivers. Drive capacity alone is ambiguous.
+Beta 3 targets Steam Deck LCD, Windows 11 x64, 16 GB RAM and 1280 × 800. OLED and other PCs lack equivalent qualification. Native SteamOS, ARM and 32-bit Windows fall outside scope. Check the original order or case model against [Valve hardware listings](https://help.steampowered.com/en/faqs/view/3D15-B320-C20E-BACD). Confirm LCD or OLED before choosing any drivers. Drive capacity alone is ambiguous.
 
 Check [Microsoft's current requirements](https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements). These include a supported 64-bit processor with at least two cores at 1 GHz, 4 GB RAM, 64 GB storage, UEFI with Secure Boot capability, TPM 2.0, DirectX 12 graphics with WDDM 2.0 and a 720p display above nine inches with eight bits per channel. **The built-in Deck display is smaller.** A working reference setup does not establish Windows eligibility or support. Proceed only with a qualifying configuration. Stop if requirements fail or remain uncertain. Never bypass setup checks.
 
@@ -95,7 +95,7 @@ AC power  -->  USB-C hub  -->  Deck
 Disconnected: backup, microSD, recovery USB
 ```
 
-The diagrams in C and D are connection and menu guides. Actual firmware and Setup labels vary. Setup was captured on Beta 2. The other interface examples are authentic Beta 1 captures.
+The diagrams in C and D are connection and menu guides. Actual firmware and Setup labels vary. Setup was captured on Beta 3. The other interface examples are authentic Beta 1 captures.
 
 ## D · Install Windows only if needed
 
@@ -150,57 +150,57 @@ Use only the OLED section. Check Valve's BIOS prerequisite for Bluetooth before 
 
 Honor restart prompts and save work between installations. Apart from prerequisites such as APU before LCD audio, follow current vendor guidance for order. Boot into Windows and test a trusted web page, confirm display resolution and graphics adapter in Windows Settings, play a low-volume test sound and inspect Device Manager for warnings. Try the reader with spare media. If a device is absent, recheck model and extraction, restart and consult Valve's notes. Avoid third-party driver packs. Stop here if essential devices still fail.
 
-## F · Install Session Deck Beta 2
+## F · Install Session Deck Beta 3
 
 Open the [official website](https://prestodaproducer-commits.github.io/) and choose Get started. Check the prerequisites and backup warnings in A. This step assumes working Windows. The free download needs no account. Choose the named release asset. GitHub's automatic source archives contain website files.
 
 ### Verify your copy
 
-Use only the official Session Deck Beta 2 release page published by Black Eclipse Software LLC at [GitHub Releases](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.2).
+Use only the official Session Deck Beta 3 release page published by Black Eclipse Software LLC at [GitHub Releases](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3).
 
-Download [Session-Deck-Beta-2.zip](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.2/Session-Deck-Beta-2.zip) and [SHA256SUMS.txt](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.2/SHA256SUMS.txt). Avoid reposted installers and third-party mirrors. Open PowerShell in the download folder. Run the following command and compare all 64 characters with the ZIP line from that trusted source. A checksum detects differences. A checksum supplied only by an unknown sender cannot establish publisher identity.
+Download [Session-Deck-Beta-3.zip](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.3/Session-Deck-Beta-3.zip) and [SHA256SUMS.txt](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.3/SHA256SUMS.txt). Avoid reposted installers and third-party mirrors. Open PowerShell in the download folder. Run the following command and compare all 64 characters with the ZIP line from that trusted source. A checksum detects differences. A checksum supplied only by an unknown sender cannot establish publisher identity.
 
-    Get-FileHash -Algorithm SHA256 -LiteralPath '.\Session-Deck-Beta-2.zip'
+    Get-FileHash -Algorithm SHA256 -LiteralPath '.\Session-Deck-Beta-3.zip'
 
-If the values differ, stop. Right-click a matching ZIP and choose **Extract All** into a new local folder. Open PowerShell in the extracted **Session-Deck-Beta-2** folder. Run the command below and compare all 64 characters with the **Installer/Session-Deck-Beta-2-Setup.exe** line in the official SHA256SUMS.txt.
+If the values differ, stop. Right-click a matching ZIP and choose **Extract All** into a new local folder. Open PowerShell in the extracted **Session-Deck-Beta-3** folder. Run the command below and compare all 64 characters with the **Installer/Session-Deck-Beta-3-Setup.exe** line in the official SHA256SUMS.txt.
 
-    Get-FileHash -Algorithm SHA256 -LiteralPath '.\Installer\Session-Deck-Beta-2-Setup.exe'
+    Get-FileHash -Algorithm SHA256 -LiteralPath '.\Installer\Session-Deck-Beta-3-Setup.exe'
 
 > The installer is unsigned. Windows may show a SmartScreen warning or an unknown publisher. **Do not run setup** if either hash differs, security software reports a threat, Windows blocks the file or you cannot verify its origin. Keep Microsoft Defender, SmartScreen and other protections enabled. Setup needs no administrator approval.
 
-### Updating from Beta 1
+### Updating from an earlier beta
 
-Beta 2 uses a separate folder and shortcuts. Save projects, finish recordings, back up Data and close Beta 1 before launching Beta 2. Setup leaves Beta 1 intact and does not migrate your library or preferences. Use copies of projects and re-add sample folders. To return, close Beta 2 and open the Beta 1 shortcut.
+Save projects, back up Data and quit earlier versions before installing. Beta 3 has its own Start entry and data folder. It shares one desktop shortcut, Return to Session Deck. Setup leaves previous installations and their data in place. Re-add sample folders and use copies of projects. For rollback, quit Beta 3 and open the earlier version from Start.
 
 ### What setup changes
-Read the [MIT transition](https://prestodaproducer-commits.github.io/license.html) first. Beta 2 includes the MIT software license. Review START-HERE.html, LICENSE.txt, KnownIssues.md and the third-party notices in Documentation. If Windows reports an unknown publisher or anything unexpected, stop and consult official support. Never bypass security controls. Close all Beta 2 windows. Run the setup file under **Installer** and choose **Install Beta 2**. It adds the launcher with Sample Lab, local application and software catalogs, offline documentation and notices to **%LOCALAPPDATA%\SessionDeck-Beta2-Public**. Windows Start gains **Session Deck Beta 2 (Public)**. The desktop gains **Return to Session Deck Beta 2 (Public)**. No automatic startup, wallpaper change, device provisioning, external software installation or updater is involved.
+Read the [MIT transition](https://prestodaproducer-commits.github.io/license.html) first. Beta 3 includes the MIT software license. Review START-HERE.html, LICENSE.txt, KnownIssues.md and the third-party notices in Documentation. If Windows reports an unknown publisher or anything unexpected, stop and consult official support. Never bypass security controls. Close all Beta 3 windows. Run the setup file under **Installer** and choose **Install Beta 3**. It adds the launcher with Sample Lab, local application and software catalogs, offline documentation and notices to **%LOCALAPPDATA%\SessionDeck-Beta3-Public**. Windows Start gains **Session Deck Beta 3 (Public)**. Install, Repair and Desktop Mode share one **Return to Session Deck** shortcut. It opens the edition that last created or repaired it. Setup consolidates recognized older links and preserves unrelated ones. Older installers can recreate duplicates. Choose Repair Beta 3 to consolidate them again. No automatic startup, wallpaper change, device provisioning, external software installation or updater is involved.
 
 Keep the ZIP, checksum and setup file together. The EXE under build uses the surrounding files and creates Data on use. Keep the folder together. There is no supported portable application package.
 
-![Official per-user setup. Choose Install Beta 2 for a first installation.](assets/session-deck-beta-2-setup.png)
+![Official per-user setup. Choose Install Beta 3 for a first installation.](assets/session-deck-beta-3-setup.png)
 
 ### Known SHA-256 values
 
 ZIP
 
-    A60143F2F963B648E6B2BD21A7CAD042C73BEA116AB4DF234F512E7887CE2BFA
+    AF128C1DF20F00EC01B47243D3D1BF8DC4E0680AE78A0DE09ED6667DE2F68952
 
 Setup EXE
 
-    ED7EBE28AC1BB6B24C1732A8CB41C34FFC5385A3D11FC600E02EDEF78837A30E
+    B6FC233CE9303D94FF99F49BB9D84A7AF27F540A77C031DBFCDCE8C1D113026A
 
 A matching checksum is an integrity check. It cannot guarantee safety.
 
 ### First launch
 
-1. Choose **Session Deck Beta 2 (Public)** in Start. Confirm Home appears. Open Settings and return Home. Check F11 with a keyboard.
+1. Choose **Session Deck Beta 3 (Public)** in Start. Confirm Home appears. Open Settings and return Home. Check F11 with a keyboard.
 2. Open DAW Mode → Register application and choose a trusted installed executable if available. Refresh discovery. For a standalone instrument use Instrument Mode. Skip missing tools.
 3. Open **Sample Lab → Library → Library locations → Add folder(s)**. Choose a folder of your own short WAV copies. Keep originals read-only. Refresh index. Lower volume and audition one file. See I for format limits.
 4. Save changes in Lab and any external host separately. Stop recording. Use **Power → Windows desktop** or tray Quit to exit completely. Desktop Mode alone keeps the launcher running.
 
 ## G · Add your own music tools
 
-The caption “All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!” describes workflows. Only the interface, integrated Lab, launcher, catalogs, documentation, support libraries and setup infrastructure come with Beta 2. The catalog grants no entitlements.
+The caption “All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!” describes workflows. Only the interface, integrated Lab, launcher, catalogs, documentation, support libraries and setup infrastructure come with Beta 3. The catalog grants no entitlements.
 
 1. **DAWs.** A digital audio workstation records and arranges projects. Obtain a compatible Windows version directly from its publisher. Check processor, storage and license requirements. Install, activate and test it in Windows first. Refresh DAW Mode or register its EXE. Save and reopen a test project in the host.
 2. **Standalone instruments and synthesizers.** Choose a standalone edition when you want a launchable app. Install vendor content independently. Test the output and MIDI input before registering in Instrument Mode. A synth offered only as a plug-in needs a host.
@@ -242,9 +242,9 @@ This page controls a separately supplied compatible emulator. The dedicated rout
 Use **Refresh devices** after connecting an interface. Check Windows output, input, peaks and volume before choosing a profile. Select an input, output and channel, monitor input, then start or stop a MIDI route. Avoid feeding an output straight back to its input. Save useful profiles. Windows volume controls change the Windows level. Performance shows processes and available power profiles. Changing a power profile affects Windows and can affect battery life.
 
 ### Settings, Workspace and desktop return
-**Settings → About & version → User manual** opens the shorter guide shipped with Beta 2. Appearance toggles reduced motion. Startup behavior changes how the Start shortcut opens. Manage Windows startup apps opens Windows settings. Set telemetry rate changes local status polling. Updates opens Windows Update. Session Deck automatic updates remain off.
+**Settings → About & version → User manual** opens the shorter guide shipped with Beta 3. Appearance toggles reduced motion. Startup behavior changes how the Start shortcut opens. Manage Windows startup apps opens Windows settings. Set telemetry rate changes local status polling. Updates opens Windows Update. Session Deck automatic updates remain off.
 
-Use **Workspace** to select open windows, adjust the split and save a preset. Open the external app first. If a window is missing, restore it on the current display and try again. **Desktop Mode** leaves the launcher running. Resume via its public desktop link, tray menu or a configured controller return shortcut. Use **Power → Windows desktop** or the tray Quit command to exit. Save each external app separately.
+Use **Workspace** to select open windows, adjust the split and save a preset. Open the external app first. If a window is missing, restore it on the current display and try again. **Desktop Mode** leaves the launcher running. Resume via Return to Session Deck on the desktop, tray menu or a configured controller return shortcut. Use **Power → Windows desktop** or the tray Quit command to exit. Save each external app separately.
 
 ![Settings exposes display, controls, startup behavior and workspace options.](assets/session-deck-settings.png)
 
@@ -323,7 +323,7 @@ Start with shared WASAPI. Select output, buffer, master gain and mute. Preview s
 ## J · Repair, removal and project recovery
 
 ### Make and verify a backup
-Stop and save active takes. Save Lab and host projects separately. Close Beta 2. Copy **%LOCALAPPDATA%\SessionDeck-Beta2-Public\Data** as a whole to a dated backup outside the installation. Include any external originals, recordings, project folders and settings you depend on. A normal project references audio. If using a portable project, keep its source too.
+Stop and save active takes. Save Lab and host projects separately. Close Beta 3. Copy **%LOCALAPPDATA%\SessionDeck-Beta3-Public\Data** as a whole to a dated backup outside the installation. Include any external originals, recordings, project folders and settings you depend on. A normal project references audio. If using a portable project, keep its source too.
 
 Compare the file count and sizes of both trees. Check SHA-256 for critical files on both sides, including preferences.json, SampleLab\library.sqlite and named projects. In PowerShell, substitute the full path of each file below. Keep the original until its copy matches.
 
@@ -335,18 +335,18 @@ Lab checks for recovery saves every five seconds during work. A previous good re
 ### Reinstall and restore settings
 For program damage, repair first. For rollback, quit and remove via the matching installer. If you have an earlier working launcher, reopen its original shortcut. Otherwise continue in Windows. Setup does not undo changes in other apps, Windows settings or source files.
 
-To restore Beta 2, verify and reinstall the same public package. With Beta 2 closed, keep the current Data folder as a separate dated backup, then copy the entire verified Data backup into its place. For settings alone, save the current preferences.json and restore a known-good copy. The app also attempts preferences.json.previous when the current JSON is unreadable. Never merge live SQLite files. Reopen the public Start entry and check project paths before saving. Use Library locations → Restore library database only with a verified index backup.
+To restore Beta 3, verify and reinstall the same public package. With Beta 3 closed, keep the current Data folder as a separate dated backup, then copy the entire verified Data backup into its place. For settings alone, save the current preferences.json and restore a known-good copy. The app also attempts preferences.json.previous when the current JSON is unreadable. Never merge live SQLite files. Reopen the public Start entry and check project paths before saving. Use Library locations → Restore library database only with a verified index backup.
 
 ### Desktop
 Public setup leaves startup and wallpaper unchanged. If you selected an image yourself, keep a permanent copy of your prior wallpaper and restore it through Windows Settings → Personalization → Background. Uninstall does not restore manual wallpaper changes or reposition desktop icons.
 
 ### Repair or uninstall
 
-Close every Beta 2 instance first, including minimized windows. An earlier installation keeps its own shortcuts and data. Close the other version before switching. Beta 2 does not overwrite Beta 1. Compatible older system tools may supply catalogs and optional integrations. Conflicting catalogs, mismatched package files or occupied links can stop installation. Setup never imports an earlier sample index or settings.
+Close every Beta 3 instance first, including minimized windows. Earlier installations retain separate Start entries and data. Close the other version before switching. Beta 3 uses a separate installation folder. Compatible older system tools may supply catalogs and optional integrations. Conflicting catalogs, mismatched package files or occupied links can stop installation. Setup never imports an earlier sample index or settings.
 
-Reopen the same installer. **Repair Beta 2** verifies matching files and restores missing ones. It refuses different contents. After interruption, rerun setup. Use Install if no package record exists. An unfinished temporary file may remain. Preserve it until the working installation and data have been checked. For altered program files, back up the whole public folder, choose **Remove Beta 2**, keep changed files outside the install path and reinstall. Never discard Data to fix a program file.
+Reopen the same installer. **Repair Beta 3** verifies matching files and restores missing ones. It refuses different contents. After interruption, rerun setup. Use Install if no package record exists. An unfinished temporary file may remain. Preserve it until the working installation and data have been checked. For altered program files, back up the whole public folder, choose **Remove Beta 3**, keep changed files outside the install path and reinstall. Never discard Data to fix a program file.
 
-Choose **Remove Beta 2** and confirm to remove matching program files and owned links. Data, edited files, external content and separately created shortcuts remain. Empty folders can remain. For a later beta, save and back up first, verify the new download, follow its migration notes and keep this installer for rollback. Never unpack a new version over Data.
+Choose **Remove Beta 3** and confirm to remove matching program files and owned links. Data, edited files, external content and unrelated shortcuts remain. Empty folders can remain. For a later beta, save and back up first, verify the new download, follow its migration notes and keep this installer for rollback. Never unpack a new version over Data.
 
 ## K · Return to SteamOS
 
@@ -385,7 +385,7 @@ The installer is unsigned. Production certification remains on HOLD and the upda
 - **Storage** • Removable-drive changes, very long paths and Explorer responsiveness can vary. Indexing takes time. A confirmed move or rename affects real files.
 - **Audio** • External interfaces, ASIO configurations, exclusive modes, sustained playback, MIDI disconnects, monitoring, capture and latency remain device-dependent. Interrupted takes may lose audio.
 - **External tools** • Catalog entries may be outdated. A fresh install has no vendor tools, queue worker, dedicated Carla package, FM-1 runtime or firmware. Publisher links, host import, drag-and-drop, session recall and emulator workflows depend on separate software. Slice ordering and MIDI exchange are available. This release makes no claim of a standalone multitrack sequencer.
-- **Installation** • The package is unsigned. Older system-wide tools can supply the catalogs in preference to the local copies. Use one Beta 2 instance at a time. Sign-in text refers to systems with an earlier installation. Technical folder names may retain older identifiers.
+- **Installation** • The package is unsigned. Older system-wide tools can supply the catalogs in preference to the local copies. Use one Beta 3 instance at a time. Sign-in text refers to systems with an earlier installation. Technical folder names may retain older identifiers.
 - **Updates and rollback** • Production updating is on hold. Reinstall manually. Removal keeps data, changes made in external programs and any manually selected wallpaper.
 
 ### Reference and scope
@@ -410,7 +410,7 @@ These are diagnostic suggestions. For a missing setup disk or uncertain Windows 
 Compare a missed tap with a mouse click and F11. Check the active window, Windows recognition and controller mapping. Try a wired keyboard while diagnosing. For ASIO, confirm the correct vendor driver, matching sample rates and preferred buffer. Close other audio clients and compare shared WASAPI. Try the interface directly or with sufficient hub power. Stop capture before unplugging. Record the configuration that works.
 
 ### Setup fails or the launcher will not open
-Check the checksum, fully extract to a short local path, check space and close all Beta 2 windows. Verify the platform, shortcut folders and .NET Framework. Policy blocks should be respected. Resolve a link conflict by preserving the old shortcut under a different name. If setup identifies an incompatible catalog, keep the existing installation intact. Do not replace system tools to force the install.
+Check the checksum, fully extract to a short local path, check space and close all Beta 3 windows. Verify the platform, shortcut folders and .NET Framework. Policy blocks should be respected. Resolve a link conflict by preserving the old shortcut under a different name. If setup identifies an incompatible catalog, keep the existing installation intact. Do not replace system tools to force the install.
 
 Open the public Start entry. Check the tray in case another copy is active. Use Repair for missing files. For persistent failures, back up Data, read launcher.log if present and follow Recovery. A missing program record or changed component calls for a verified reinstall, never an overwrite of your projects.
 
@@ -426,7 +426,7 @@ Move the pointer or finger inside the results before scrolling. Use the inner th
 Lower volume before changing devices. Check Windows output, Sample Lab output, mute, master and preview gain. Close competing exclusive clients. Try shared WASAPI and a larger buffer. Confirm input and format in Record. If a port disappears, stop the route, reconnect, refresh devices and reselect both ports and channel. Check pad mappings. Use MIDI panic for stuck notes.
 
 ### Recovery, wallpaper and removal
-For a failed save, keep the original and try Save As on local storage. Use the recovery file or a snapshot before starting new work. If the wallpaper was changed manually, reselect the previous image in Windows Personalization. If removal is blocked, quit via the tray, reopen the matching setup and choose Remove Beta 2. See Recovery for retained files.
+For a failed save, keep the original and try Save As on local storage. Use the recovery file or a snapshot before starting new work. If the wallpaper was changed manually, reselect the previous image in Windows Personalization. If removal is blocked, quit via the tray, reopen the matching setup and choose Remove Beta 3. See Recovery for retained files.
 
 ### Feedback and privacy
 
@@ -437,7 +437,7 @@ Public issues are visible to everyone. For vulnerabilities use **blackeclipsesof
 Choose **Quick settings → Beta Feedback & Diagnostics**. Enter a concise description, expected behavior and actual result. Select severity and include a screenshot only if useful. The report is saved locally in **Data\BetaFeedback**. This action does not submit the ZIP. Open and review it first.
 
 ### Where work is stored
-**%LOCALAPPDATA%\SessionDeck-Beta2-Public\Data** contains preferences.json, its previous revision when available, the SampleLab folder, firmware imports and state when used, and local diagnostic data. SampleLab\library.sqlite indexes paths and metadata such as favorites, tags, categories and scan state. Analysis may compute content hashes and cache derived audio or waveforms. Projects, snapshots, edits, kits, controller mappings, take checkpoints and collected audio can reside under SampleLab. Recording and export destinations can be elsewhere.
+**%LOCALAPPDATA%\SessionDeck-Beta3-Public\Data** contains preferences.json, its previous revision when available, the SampleLab folder, firmware imports and state when used, and local diagnostic data. SampleLab\library.sqlite indexes paths and metadata such as favorites, tags, categories and scan state. Analysis may compute content hashes and cache derived audio or waveforms. Projects, snapshots, edits, kits, controller mappings, take checkpoints and collected audio can reside under SampleLab. Recording and export destinations can be elsewhere.
 
 Application discovery reads Windows registration data, configured locations, installed programs, plug-in folders and optional tool state. Compatible tools may use **%LOCALAPPDATA%\SonusDeck\Software**. Launcher projects can use **Music\SONUS Projects** or removable storage. A configured folder can be networked or synchronized by other software.
 
@@ -451,7 +451,7 @@ Setup leaves data on removal. Retain backups and manually manage files you no lo
 
 ## N · Licensing transition and notices
 
-Beta 2 includes the MIT license for eligible first-party code. Official artwork stays reserved and dependencies retain their own terms.
+Beta 3 includes the MIT license for eligible first-party code. Official artwork stays reserved and dependencies retain their own terms.
 
 Black Eclipse Software LLC makes the eligible first-party software for Session Deck 1.1.0-beta.1 and integrated Sample Lab available under the [MIT License](https://prestodaproducer-commits.github.io/LICENSE.txt). This announcement supersedes the original proprietary evaluation terms for that software, including eligible code in the December 30, 2026 official binaries. The historical installer, bundled guide and license still show the original terms. The ZIP and its SHA-256 remain unchanged. No reinstall is needed.
 
@@ -485,7 +485,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 ### What you are building
 
-Session Deck 1.1.0-beta.2 uses C# and Windows Forms on .NET Framework 4.8, with Windows SQLite, Windows APIs and integrated Sample Lab. The source edition produces a working unofficial x64 launcher and a separate per-user installer. The preserved official download uses its original icon, name and help files. Do not use this build to repair an official installation.
+Session Deck 1.1.0-beta.3 uses C# and Windows Forms on .NET Framework 4.8, with Windows SQLite, Windows APIs and integrated Sample Lab. The source edition produces a working unofficial x64 launcher and a separate per-user installer. The preserved official download uses its original icon, name and help files. Do not use this build to repair an official installation.
 
 Use Windows 11 x64 with .NET Framework 4.8.x and PowerShell 7, plus Git for contributions. Use a standard test account, short writable paths and a trusted, clean checkout. No signing certificate, IDE, API key or private environment variable is needed. Use [Microsoft PowerShell](https://github.com/PowerShell/PowerShell/releases), [Git for Windows](https://git-scm.com/download/win) and the [Session Deck repository](https://github.com/prestodaproducer-commits/session-deck).
 
@@ -523,12 +523,12 @@ The original snapshot starts from tag v1.1.0-beta.1, commit 937ad26260012aa4d4e1
 Use a separate branch and keep a clean copy for comparison. These three edits were built together and passed the fixture checks. The color and title were also read from the compiled assembly. No physical display testing is implied.
 
 1. **Theme.** In src/ConsoleDesign.cs find Theme.Amber and change Color.FromArgb(237,96,0) to Color.FromArgb(0,125,140). Rebuild and check the accent. Review contrast against Canvas and Surface and inspect focused controls. Cyan and Blue also supply text colors.
-2. **Title.** In src/BuildIdentity.cs change the Name constant from Session Deck Beta 2 (Unofficial) to Studio Test (Unofficial). Rebuild to change the main window and tray label. For a distributed fork also customize the assembly title, product and About heading there. Keep the version and authorship accurate.
+2. **Title.** In src/BuildIdentity.cs change the Name constant from Session Deck Beta 3 (Unofficial) to Studio Test (Unofficial). Rebuild to change the main window and tray label. For a distributed fork also customize the assembly title, product and About heading there. Keep the version and authorship accurate.
 3. **Badge.** In src/Brand.cs change DrawRectangle(p,11,11,14,14) to DrawEllipse(p,11,11,14,14). The neutral MIT symbol becomes a ring inside a circle. Symbol draws in a 36-unit square. Review both compact and wide labels in Draw. The caption layout splits at DAWs, so update the split logic if that word changes.
 
 ### Personalize the package
 
-Brand.LoadIcon reads the executable icon. Provide an original multi-size ICO and add an explicit /win32icon argument to each desired compiler invocation in Build.ps1. The default build requires no external logo. Setup.cs controls Product, Channel, assembly metadata, window title, LocalApplicationData subfolder and both shortcut names. Give your fork unique values, package marker, launcher mutex and window messages. Keep Setup and Launcher.cs synchronized. If changing the EXE name update the build, smoke check and Files array together. Confirm installation and removal only in a disposable profile before distributing your own package. Wallpaper stays a user choice under Windows Personalization.
+Brand.LoadIcon reads the executable icon. Provide an original multi-size ICO and add an explicit /win32icon argument to each desired compiler invocation in Build.ps1. The default build requires no external logo. Setup.cs controls Product, Channel, assembly metadata, window title, LocalApplicationData subfolder and the Start name. ReturnShortcut.cs controls the shared desktop name and migration rules. Give your fork unique values, package marker, launcher mutex and window messages. Keep Setup and Launcher.cs synchronized. If changing the EXE name update the build, smoke check and Files array together. Confirm installation and removal only in a disposable profile before distributing your own package. Wallpaper stays a user choice under Windows Personalization.
 
 ### Add or adjust an application
 
@@ -548,4 +548,4 @@ Follow RecordPage.cs, LabCapture.cs and TakeRecovery.cs for capture and recovery
 
 Run both commands in O. Follow the [community packaging guide](https://github.com/prestodaproducer-commits/session-deck/blob/main/BUILD.md) to generate the ZIP and checksums. Check the diff, remove personal paths and use original test material. Submit a focused patch through the contribution route, with reproduction steps and test scope. MIT permits commercial and noncommercial forks, closed modifications and redistributed builds. Include the copyright and MIT permission notice with copies or substantial portions. Retain all applicable third-party notices. Keep official artwork separate and identify the independent publisher. Ship only intended outputs, never the entire working folder or caches.
 
-To return, save projects separately and exit the mod. If installed, remove it with its matching unofficial setup. Preserve its Data directory. Start the official shortcut or reinstall using F. Restore only a verified, compatible official backup as described in J. Avoid overwriting official settings with fork data.
+To return, save projects separately and exit the mod. If installed, remove it with its matching unofficial setup. Preserve its Data directory. Open the official edition from Start or reinstall using F. Restore only a verified, compatible official backup as described in J. Avoid overwriting official settings with fork data.
