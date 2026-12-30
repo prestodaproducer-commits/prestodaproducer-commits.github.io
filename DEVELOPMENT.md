@@ -4,7 +4,7 @@
 
 ### What you are building
 
-Session Deck 1.1.0-beta.3 uses C# and Windows Forms on .NET Framework 4.8, with Windows SQLite, Windows APIs and integrated Sample Lab. The source edition produces a working unofficial x64 launcher and a separate per-user installer. The preserved official download uses its original icon, name and help files. Do not use this build to repair an official installation.
+Session Deck 1.1.0-beta.4 uses C# and Windows Forms on .NET Framework 4.8, with Windows SQLite, Windows APIs and integrated Sample Lab. The source edition produces a working unofficial x64 launcher and a separate per-user installer. The preserved official download uses its original icon, name and help files. Do not use this build to repair an official installation.
 
 Use Windows 11 x64 with .NET Framework 4.8.x and PowerShell 7, plus Git for contributions. Use a standard test account, short writable paths and a trusted, clean checkout. No signing certificate, IDE, API key or private environment variable is needed. Use [Microsoft PowerShell](https://github.com/PowerShell/PowerShell/releases), [Git for Windows](https://git-scm.com/download/win) and the [Session Deck repository](https://github.com/prestodaproducer-commits/session-deck).
 
@@ -42,7 +42,7 @@ The snapshot starts from tag v1.1.0-beta.1, commit 937ad26260012aa4d4e13a477a225
 Use a separate branch and keep a clean copy for comparison. These three edits were built together and passed the fixture checks. The color and title were also read from the compiled assembly. No physical display testing is implied.
 
 1. **Theme.** In src/ConsoleDesign.cs find Theme.Amber and change Color.FromArgb(237,96,0) to Color.FromArgb(0,125,140). Rebuild and check the accent. Review contrast against Canvas and Surface and inspect focused controls. Cyan and Blue also supply text colors.
-2. **Title.** In src/BuildIdentity.cs change the Name constant from Session Deck Beta 3 (Unofficial) to Studio Test (Unofficial). Rebuild to change the main window and tray label. For a distributed fork also customize the assembly title, product and About heading there. Keep the version and authorship accurate.
+2. **Title.** In src/BuildIdentity.cs change the Name constant from Session Deck Beta 4 (Unofficial) to Studio Test (Unofficial). Rebuild to change the main window and tray label. For a distributed fork also customize the assembly title, product and About heading there. Keep the version and authorship accurate.
 3. **Badge.** In src/Brand.cs change DrawRectangle(p,11,11,14,14) to DrawEllipse(p,11,11,14,14). The neutral MIT symbol becomes a ring inside a circle. Symbol draws in a 36-unit square. Review both compact and wide labels in Draw. The caption layout splits at DAWs, so update the split logic if that word changes.
 
 ### Personalize the package
@@ -68,3 +68,11 @@ Follow RecordPage.cs, LabCapture.cs and TakeRecovery.cs for capture and recovery
 Run both commands in O. Follow the [community packaging guide](https://github.com/prestodaproducer-commits/session-deck/blob/main/BUILD.md) to generate the ZIP and checksums. Check the diff, remove personal paths and use original test material. Submit a focused patch through the contribution route, with reproduction steps and test scope. MIT permits commercial and noncommercial forks, closed modifications and redistributed builds. Include the copyright and MIT permission notice with copies or substantial portions. Retain all applicable third-party notices. Keep official artwork separate and identify the independent publisher. Ship only intended outputs, never the entire working folder or caches.
 
 To return, save projects separately and exit the mod. If installed, remove it with its matching unofficial setup. Preserve its Data directory. Open the official edition from Start or reinstall using F. Restore only a verified, compatible official backup as described in J. Avoid overwriting official settings with fork data.
+
+## Discovery and migration development
+
+The partial Core in src/Discovery.cs combines catalog entries with Windows installation evidence. Keep the scan local, shallow and bounded. Plug-in architecture comes from PE headers. Never load a plug-in in the scanner. DiscoveryPage.cs combines results and exposes folder controls. LibraryUpdates.cs uses debounced local notifications as hints for the existing SQLite scanner. Keep Volume + Relative identity separate from the displayed path.
+
+Migration.cs runs before the launcher or its database services open. It accepts supported earlier official public markers with data, verifies installed version metadata, prevents concurrent source launches, stages a separate snapshot and validates the database contract, projects and preferences. Backups use the same parent volume as Data. Never reuse an official marker or enumerate arbitrary forks automatically. When changing schemas, test old, new, corrupt and interrupted states before enabling import. Keep user paths, firmware, inventories, migration records, samples and profiles out of source control.
+
+Run tests/Smoke.ps1 in a clean checkout. DiscoveryTests.cs uses temporary folders, synthetic registry values, a local Start shortcut fixture, PE samples, a mock runtime digest, synthetic .fwsc headers and disposable SQLite databases. It exercises migration, rollback, a failed commit and interrupted-start recovery. The fixture does not certify hardware or real firmware execution.

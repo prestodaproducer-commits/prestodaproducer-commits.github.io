@@ -8,8 +8,6 @@
 - **Storage** • Removable-drive changes, very long paths and Explorer responsiveness can vary. Indexing takes time. A confirmed move or rename affects real files.
 - **Audio** • External interfaces, ASIO configurations, exclusive modes, sustained playback, MIDI disconnects, monitoring, capture and latency remain device-dependent. Interrupted takes may lose audio.
 - **External tools** • Catalog entries may be outdated. A fresh install has no vendor tools, queue worker, dedicated Carla package, FM-1 runtime or firmware. Publisher links, host import, drag-and-drop, session recall and emulator workflows depend on separate software. Slice ordering and MIDI exchange are available. This release makes no claim of a standalone multitrack sequencer.
-- **Installation** • The package is unsigned. Older system-wide tools can supply the catalogs in preference to the local copies. Use one Beta 3 instance at a time. Sign-in text refers to systems with an earlier installation. Technical folder names may retain older identifiers.
+- **Discovery and migration** • Detection is best effort. Missing drives and unsupported versions need manual attention. Import only compatible official data. Keep your backups and check project references. Legacy installers can recreate versioned return shortcuts. Repair Beta 4 to consolidate them.
+- **Installation** • The package is unsigned. Older system-wide tools can supply the catalogs in preference to the local copies. Use one Beta 4 instance at a time. Sign-in text refers to systems with an earlier installation. Technical folder names may retain older identifiers.
 - **Updates and rollback** • Production updating is on hold. Reinstall manually. Removal keeps data, changes made in external programs and any manually selected wallpaper.
-
-- **Desktop return** • Install and Repair consolidate recognized per-user return links. Old installers can recreate versioned links. Repair Beta 3 to consolidate again. Use Start to select a specific edition.
-- **Offline guide correction** • The About screen reads Public beta. The older wording described in the bundled Known issues section no longer applies.

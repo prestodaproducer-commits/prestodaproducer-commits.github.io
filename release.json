@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0-beta.3",
-  "tag": "v1.1.0-beta.3",
-  "revision": "e7378df75fdbe383cc6f6bb5819c040076a44a93",
+  "version": "1.1.0-beta.4",
+  "tag": "v1.1.0-beta.4",
+  "revision": "6c1744fa26512dfc37b5a04fd046d3a25b296f18",
   "date": "2026-12-30",
-  "release": "https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3",
-  "download": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.3/Session-Deck-Beta-3.zip",
-  "checksums": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.3/SHA256SUMS.txt",
-  "notes": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.3/RELEASE-NOTES.md",
-  "sha256": "AF128C1DF20F00EC01B47243D3D1BF8DC4E0680AE78A0DE09ED6667DE2F68952",
-  "installerSha256": "B6FC233CE9303D94FF99F49BB9D84A7AF27F540A77C031DBFCDCE8C1D113026A"
+  "release": "https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.4",
+  "download": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/Session-Deck-Beta-4.zip",
+  "checksums": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/SHA256SUMS.txt",
+  "notes": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/RELEASE-NOTES.md",
+  "sha256": "FAEFDD4EBA170411507F86C9338C85812E6D69C910131332F8A4E8F5FEAC9B48",
+  "installerSha256": "5727ADCA6EF1312816A3B0B5087CC8B977A04D75FF1C91FFBA1EC65F0E244588"
 }
