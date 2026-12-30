@@ -57,3 +57,19 @@ for name in ['index.html','session-deck.html','install.html','support.html','mod
 for field in ['sha256','installerSha256']:
     assert re.fullmatch('[A-F0-9]{64}',release[field])
 print('Release metadata consistent', tag)
+
+# Keep promotional coverage and both community routes on release pages.
+group = "https://www.facebook.com/groups/1400693771946377"
+discussions = "https://github.com/prestodaproducer-commits/session-deck/discussions"
+for name in ("index.html","session-deck.html","support.html","manual.html","modding.html","install.html","changelog.html"):
+    page = Path(name).read_text(encoding="utf-8")
+    for url in (group, discussions):
+        assert 'href="' + url + '"' in page, (name, url)
+    assert "https://prestodaproducer-commits.github.io/assets/branding/session-deck-share.jpg" in page
+for name in ("README.md","DEVELOPMENT.md","ReleaseNotes.md","MANUAL.md"):
+    doc = Path(name).read_text(encoding="utf-8")
+    assert group in doc and discussions in doc, name
+tour = Path("session-deck.html").read_text(encoding="utf-8")
+for feature in ("DAW Mode","Standalone","VST2","VST3","CLAP","FM-1","Install Center","Sample Lab","Desktop Mode"):
+    assert feature in tour, feature
+assert Path("assets/branding/session-deck-studio.jpg").is_file() and Path("assets/branding/session-deck-share.jpg").is_file()

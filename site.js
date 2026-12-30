@@ -11,6 +11,8 @@ if (viewer) {
       option.setAttribute('aria-current', 'true');
       image.src = viewer.href = expand.href = option.href;
       image.alt = option.dataset.alt;
+      const caption = document.querySelector(".shot-note");
+      if (caption) caption.textContent = image.alt;
     });
   }
 }

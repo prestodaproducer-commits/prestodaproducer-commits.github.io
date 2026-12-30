@@ -177,3 +177,13 @@ summary{cursor:pointer;font-weight:600}
   .visuals .artwork{grid-row:1;margin:0}
   .showcase{padding-top:1.5rem;gap:1.55rem}
 }
+
+.gallery{flex-wrap:wrap;column-gap:.55rem;row-gap:0}
+.shot-note{color:var(--muted);font-size:.94rem;margin:.55rem 0}
+.shots figure{min-width:0}
+.shots figcaption{display:block;line-height:1.5}
+.guide .shots+h3,.guide h2:not(:first-child){margin-top:1.8rem}
+.guide .shots+h3{padding-top:.8rem}
+#screenshots h3{font-size:1.32rem;margin-top:2rem}
+footer .bar{flex-wrap:wrap}
+footer nav{flex-wrap:wrap}

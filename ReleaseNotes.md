@@ -1,5 +1,17 @@
 # Session Deck 1.1.0-beta.4 · Discovery and optional migration
 
+![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-release.jpg)
+
+Session Deck is a free, open-source, unified music production interface designed for Steam Deck running Windows 11.
+
+**All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!**
+
+Launch independently installed DAWs and standalone instruments, browse Install Center, find VST2, VST3 and CLAP candidates for your host, set up FM-1 and make kits in Sample Lab. Arrange windows in Workspace and switch back from Windows with **Return to Session Deck**. Supply third-party software, runtime and firmware separately.
+
+[See the screenshot gallery](https://prestodaproducer-commits.github.io/session-deck.html#screenshots) · [PDF manual](https://prestodaproducer-commits.github.io/Session-Deck-Manual.pdf)
+
+**[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
+
 Black Eclipse Software LLC · Windows 11 x64 · .NET Framework 4.8 · unsigned public beta
 
 [Download the ZIP](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/Session-Deck-Beta-4.zip) · [SHA-256 file](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · [Source](https://github.com/prestodaproducer-commits/session-deck/tree/v1.1.0-beta.4) · [Previous release](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3)

@@ -1,6 +1,23 @@
 # Black Eclipse Software · Session Deck Beta 4
 
-![Session Deck Amber Showcase — promotional artwork by Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-amber-showcase.jpg)
+![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-readme.jpg)
+
+Session Deck is a free, open-source, unified music production interface designed for Steam Deck running Windows 11.
+
+**All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!**
+
+Open an installed DAW from Home, or choose a standalone instrument in Instrument Mode. Pin a project, arrange windows in Workspace and switch to Windows with Desktop Mode. Use **Return to Session Deck** to come back.
+
+- **Installation Center** • Browse Install Center for publisher links, locate a trusted program and refresh discovery.
+- **Plug-ins** • Add search folders for VST2, VST3 and CLAP candidates. Load them in a compatible host.
+- **FM-1** • Select a matching runtime and authorized firmware. Native Mode offers touchscreen keys for supported combinations. Classic Mode uses the external emulator.
+- **Integrated Sample Lab** • Preview, record, edit, chop and warp audio. Map slices to pads, create kits and export your work.
+
+Keep your own DAW. Windows, third-party apps, plug-ins, runtimes and firmware are separate. Discovery cannot guarantee compatibility.
+
+[Download and verify](https://prestodaproducer-commits.github.io/install.html#download) · [Tour the workspaces](https://prestodaproducer-commits.github.io/session-deck.html#screenshots) · [Read the manual](https://prestodaproducer-commits.github.io/manual.html)
+
+**[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
 
 [Official website](https://prestodaproducer-commits.github.io/) · [Session Deck](https://prestodaproducer-commits.github.io/session-deck.html) · [Application repository](https://github.com/prestodaproducer-commits/session-deck) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md)
 

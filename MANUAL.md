@@ -1,6 +1,6 @@
 # Session Deck Beta 4
 
-![Session Deck Amber Showcase — promotional artwork by Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-amber-showcase.jpg)
+![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-studio.jpg)
 
 Installation, user and developer manual · 1.1.0-beta.4 · 30 December 2026
 
@@ -46,6 +46,14 @@ Session Deck is a Windows interface for organizing production tools on Steam Dec
 - **Working Windows 11 x64 already?** Keep it. Confirm drivers in E, then go straight to F. Installing this app requires no disk erasure.
 - **Still running SteamOS?** Read A through E and K before changing anything. Keeping SteamOS and skipping installation is safe if eligibility, backups or recovery are uncertain.
 - **Already installed?** Start at H for navigation, I for your first kit or J for repair. Read the limits in L before relying on a session.
+
+Session Deck is a free, open-source, unified music production interface designed for Steam Deck running Windows 11.
+
+**All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!**
+
+Use the touchscreen-friendly launcher to open your independently installed DAW and standalone instruments. Your DAW handles its own sessions and compatible plug-ins. Install Center links to software publishers. FM-1 needs an external runtime and authorized firmware. Sample Lab is built in. Use Workspace to arrange windows and Desktop Mode to switch to Windows.
+
+**[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
 
 ### Check eligibility first
 
@@ -95,7 +103,7 @@ AC power  -->  USB-C hub  -->  Deck
 Disconnected: backup, microSD, recovery USB
 ```
 
-The diagrams in C and D are connection and menu guides. Actual firmware and Setup labels vary. Setup and Discovery were captured on Beta 4. The other interface examples are authentic Beta 1 captures.
+The diagrams in C and D are connection and menu guides. Actual firmware and Setup labels vary. Deck views are cropped from a device running Beta 1. Setup, discovery, migration, workspace and the current launch controls show Beta 4 on Windows. The Sample Lab examples use Beta 1 test data except for the Beta 4 Projects screen. No screenshot certifies hardware or third-party compatibility.
 
 ## D · Install Windows only if needed
 
@@ -214,6 +222,8 @@ Choose **Skip / open Home** to start making music. **Settings → Discovery & im
 
 ### Import an earlier public beta
 
+![Optional import with no source selected. Choose a trusted backup or skip import.](assets/session-deck-import.png)
+
 Quit all editions and FM-1. Keep an independent backup. The first normal launch offers detected public Beta 1, 2 or 3 data, newest first. Choose a source and confirm import or skip. To import later choose **Settings → Discovery & import → Import on next start**, quit and reopen. Choose folder also accepts a trusted backup of a public installation containing its original PublicPackage.txt and Data. An installation marker is not proof of origin. Never select untrusted data.
 
 Import replaces the destination as one data set. It does not merge two libraries. Settings, manual registrations, favorites, workspace files, projects, snapshots, kits, managed audio, FM-1 imports and virtual saves are staged locally. A consistent SQLite backup preserves supported schema 1 locations, tags, ratings, favorites and collections. External audio and projects remain where they are. Leave earlier installations in place. Matching paths within the old Data folder are adjusted in supported JSON documents. Check references, drivers and missing devices after import. Old binaries, logs and disposable caches are excluded. Allow room for a second copy of managed content.
@@ -235,12 +245,14 @@ Examples of official sources include [Ableton Live](https://www.ableton.com/en/d
 
 ## H · Home and applications
 
+![Home puts installed apps, instruments and Desktop Mode within reach.](assets/session-deck-launch.png)
+
 ### Playing the FM-1 keyboard
 
 FM-1 Native Mode now plays a note on the first press. Hold to sustain and release to stop. The last finger on a key ends its note. Rapid strikes retrigger, and canceled touches release the key. Classic Mode uses the external emulator’s own controls. The Native Mode tray requires the supported Felucca 1.8.4 and engine 0.5.1 combination. Obtain authorized files separately.
 
 
-![Home with the main navigation rail and Tools. This is the actual launcher in a Windows test session before discovery completes.](assets/session-deck-home.png)
+![Steam Deck · Beta 1 — Home with installed DAWs, recent apps and instruments.](assets/deck-home.jpg)
 
 ### Move around
 Select a tile and activate it to open its destination. Use **Edit Home**, **Add shortcut** and **Reorder favorites** to organize the rows. Use the tile menu to pin an app, project or firmware entry. The header offers Keyboard, Quick settings, Workspace and Power. Use F11 for fullscreen or windowed mode and Esc to go back. Try the directional pad or stick to move, A to select, B to return, shoulders to switch sections and X for quick settings. Touch targets and controller handling depend on Windows input support.
@@ -250,17 +262,31 @@ Open an installed tile to start or return to a DAW. An unavailable tile can open
 
 Launcher **Projects** browses SSD or microSD projects. Choose Project folder, New project folder or Open selected. Use Open containing folder to inspect the path. File associations and application licenses belong to Windows and the host. Lab Projects separately stores the samples, edits and mappings for your kit.
 
-![DAW Mode checks for locally installed programs and offers manual registration.](assets/session-deck-daw.png)
+![Steam Deck · Beta 1 — DAW Mode separates installed launch tiles from setup links.](assets/deck-daws.jpg)
+
+![DAW Mode shows launch tiles for installed software and setup links for missing tools.](assets/session-deck-apps.png)
 
 ### Instrument Mode
 Use **Register standalone instrument** and **Open selected standalone** for an executable. Refresh plug-ins after installation. Discovery checks common VST3 and CLAP locations. Choose **Settings → Configure VST2 directory** for a VST2 folder. Load a plug-in inside a compatible host. Use **Presets and sessions** to browse presets, then load them in the corresponding instrument. The dedicated Carla route expects a compatible installed tool layout. Register another host as a standalone app if needed.
 
-![Instrument Mode separates standalone registration from plug-in discovery.](assets/session-deck-instruments.png)
+![Steam Deck · Beta 1 — Dexed selected under Standalone in Instrument Mode.](assets/deck-standalone.jpg)
+
+### Standalone or plug-in?
+
+Choose the standalone entry to open a separate program. A hosted candidate is only a file that the scanner found. Scan the same folder in your DAW or instrument host to confirm availability.
+
+![A search for Surge shows the standalone instrument alongside VST3 and CLAP candidates.](assets/session-deck-formats.png)
+
+![A DLL from a VST2 folder appears alongside VST3 results. Check each file in your host.](assets/session-deck-dll.png)
 
 ### FM-1 Emulation
 
 **FM-1.** Locate the exact fm1-live.exe for engine 0.5.1, or add a runtime folder. Choose a verified match or clear the preference to use automatic detection. Add one or more authorized firmware folders. Downloads is optional and requires selection. Refresh devices and files to check .fwsc candidates. Matching bytes appear once. A recognized FM-1 header does not guarantee a valid payload or license. Use Package details to check identity and digest. Folder discovery references files in place. Import .fwsc makes a managed copy. Play only trusted packages. The native tray requires matching Felucca 1.8.4 and engine hashes. Other packages use existing Classic controls where supported. Use the emulator for available presets and the existing state snapshot controls. No emulator, firmware, third-party apps or drivers are bundled or installed.
 This page controls a separately supplied compatible emulator. The dedicated route expects the matching fm1-live runtime and authorized .fwsc packages. Neither is included. With compatible tools in place, refresh devices and files, choose the package and preset, use the on-screen strip and pads, then **Save state snapshot**. Use **Recall state snapshot** to restore a saved virtual state. Back up virtual saves before importing. These controls concern software emulation. They do not install hardware firmware. Without those tools, leave the page with Home.
+
+![Configure the VST2 directory and choose separate FM-1 runtime and firmware folders.](assets/session-deck-folders.png)
+
+![Steam Deck · Beta 1 — Installed FM-1 package list and MIDI choices. No firmware is running in this view.](assets/deck-fm1.jpg)
 
 ### Audio & MIDI and Performance
 Use **Refresh devices** after connecting an interface. Check Windows output, input, peaks and volume before choosing a profile. Select an input, output and channel, monitor input, then start or stop a MIDI route. Avoid feeding an output straight back to its input. Save useful profiles. Windows volume controls change the Windows level. Performance shows processes and available power profiles. Changing a power profile affects Windows and can affect battery life.
@@ -270,10 +296,14 @@ Use **Refresh devices** after connecting an interface. Check Windows output, inp
 
 Use **Workspace** to select open windows, adjust the split and save a preset. Open the external app first. If a window is missing, restore it on the current display and try again. **Desktop Mode** leaves the launcher running. Resume via Return to Session Deck on the desktop, tray menu or a configured controller return shortcut. Use **Power → Windows desktop** or the tray Quit command to exit. Save each external app separately.
 
-![Settings exposes display, controls, startup behavior and workspace options.](assets/session-deck-settings.png)
+![Workspace offers split layouts, window switching and Return to Session Deck.](assets/session-deck-layout.png)
+
+![Desktop Mode settings include Create desktop return shortcut.](assets/session-deck-desktop.png)
 
 ### Install Center
 Search by product, format, vendor or license and check the publisher directly. A catalog listing is information, not an installation or entitlement. **Open publisher** accepts HTTPS pages. Some links may be unavailable. Use Locate installed app for a trusted program and Launch installed app to open it. The optional queue worker is separate. Use the publisher's own installer and refresh discovery. Product prices, terms, update information and Windows support may change.
+
+![The Installed filter shows the selected app and Launch installed app button.](assets/session-deck-installed.png)
 
 ## I · Sample Lab
 
@@ -333,6 +363,8 @@ Start with a Library search. Choose a seed to repeat a selection, lock the pads 
 
 ### 08 · Projects
 Use **New**, **Open**, **Save** and **Save As** for named .labproject files. Choose **Snapshot** before a major edit and **Recall snapshot** to go back. Verify audio checks references. Reconnect storage or relink matching sources before saving a recovered copy. A **Portable project** collects audio into a .labpack. Open only trusted files. A production session can recall mapping and workspace details. Save DAW state inside the host.
+
+![Save a project, recall a snapshot or make a portable copy.](assets/session-deck-lab-projects.png)
 
 ### 09 · Export
 
@@ -457,6 +489,8 @@ For a failed save, keep the original and try Save As on local storage. Use the r
 
 ### Feedback and privacy
 
+**[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
+
 [Report a bug](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=feature_request.yml) · [Support](https://prestodaproducer-commits.github.io/support.html)
 
 Public issues are visible to everyone. For vulnerabilities use **blackeclipsesoftware@gmail.com** privately. Never post credentials, license keys, identifiable details, private audio or unreviewed diagnostics.
@@ -572,6 +606,8 @@ LabShell.cs connects Library, Record, Sample Editor, Chop, Warp, Sampler, Kit Ge
 Follow RecordPage.cs, LabCapture.cs and TakeRecovery.cs for capture and recovery. SampleRecipes.cs, EditState.cs and SampleDsp.cs describe edits. SamplerPage.cs, SamplerAudio.cs and KitGeneratorPreset.cs manage pads and kits. LabProject.cs and ProjectPageLab.cs handle saved state. SliceExport.cs and KitInterchange.cs cover exchange. Extend SampleValidation.cs with synthetic input for changes to processing. Preserve originals and verify round trips, cancellation, unavailable devices and previous preferences.
 
 ### Share a change or return to the official release
+
+**[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
 
 Run both commands in O. Follow the [community packaging guide](https://github.com/prestodaproducer-commits/session-deck/blob/main/BUILD.md) to generate the ZIP and checksums. Check the diff, remove personal paths and use original test material. Submit a focused patch through the contribution route, with reproduction steps and test scope. MIT permits commercial and noncommercial forks, closed modifications and redistributed builds. Include the copyright and MIT permission notice with copies or substantial portions. Retain all applicable third-party notices. Keep official artwork separate and identify the independent publisher. Ship only intended outputs, never the entire working folder or caches.
 
