@@ -2,6 +2,6 @@
 
 [Official website](https://prestodaproducer-commits.github.io/) · [Session Deck](https://prestodaproducer-commits.github.io/session-deck.html) · [Application repository](https://github.com/prestodaproducer-commits/session-deck) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md)
 
-[Report a bug](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=feature_request.yml) · [Support](https://prestodaproducer-commits.github.io/support.html) · [Security](https://github.com/prestodaproducer-commits/session-deck/blob/main/SECURITY.md)
+[GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) · [Report a bug](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=feature_request.yml) · [Support](https://prestodaproducer-commits.github.io/support.html) · [Security](https://github.com/prestodaproducer-commits/session-deck/blob/main/SECURITY.md)
 
 This repository publishes the website and preserves the original release downloads. Review [Windows requirements and data loss](https://prestodaproducer-commits.github.io/install.html) before downloading. Eligible software is now [MIT licensed](TRANSITION.md). Original artwork and brand identifiers remain [reserved](BRANDING.md).
