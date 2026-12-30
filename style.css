@@ -163,3 +163,17 @@ summary{cursor:pointer;font-weight:600}
 @media(max-width:850px){header nav{justify-content:center}}
 @media(max-width:525px){header nav{gap:0 .65rem}header nav a{font-size:.8rem}}
 .guide h1{text-wrap:balance}
+
+/* Promotional artwork and application screenshots have separate controls. */
+.artwork,.artwork img{display:block;width:100%;height:auto;border-radius:12px}
+.artwork{margin:1.5rem auto;overflow:hidden;box-shadow:0 0 0 1px #65422b}
+.visuals{min-width:0}
+.visuals .artwork{margin:0 auto 1.5rem}
+.guide .welcome{margin:1.25rem 0}
+.welcome .primary{line-height:1.4}
+.welcome span{font-size:1.2em}
+@media(max-width:850px){
+  .visuals{display:contents}
+  .visuals .artwork{grid-row:1;margin:0}
+  .showcase{padding-top:1.5rem;gap:1.55rem}
+}

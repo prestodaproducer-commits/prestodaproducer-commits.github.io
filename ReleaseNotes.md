@@ -1,3 +1,5 @@
+![Session Deck Amber Showcase — promotional artwork by Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-amber-showcase.jpg)
+
 # Session Deck Beta 1
 
 **All-in-one production for on the go — DAWs, Standalone, VSTs, FM-1, and more!**
@@ -7,6 +9,8 @@
 Start with a WAV and finish with a kit. Open Sample Lab from Session Deck’s Home screen, search your library, audition a section and send slices to pads. Save a snapshot, export your sounds and launch your installed DAW from the same app.
 
 One installer includes Session Deck, Sample Lab and the offline manual. Bring your own audio. The screenshots use an empty library or synthetic examples. No samples are bundled. Read the MIT transition and separate third-party notices before installing.
+
+[Read the pinned Beta 1 welcome announcement](https://github.com/prestodaproducer-commits/session-deck/discussions/1)
 
 ## Now available under MIT
 

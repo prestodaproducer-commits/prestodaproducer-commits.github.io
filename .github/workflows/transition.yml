@@ -27,6 +27,6 @@ jobs:
           body = release["body"].replace("\r","").strip()
           notes = Path("ReleaseNotes.md").read_text().strip()
           if body != notes:
-              assert hashlib.sha256(body.encode()).hexdigest() == "fd59b54628494452eed9246fd33ff1fe47139e4041c32213bea77c4b11ffab9b"
+              assert hashlib.sha256(body.encode()).hexdigest() == "806794acf09ddd519de6b4d130c3a4d6fa3569fd3f14b4a37aeb0a984604f696"
               subprocess.run(["gh","api","-X","PATCH",endpoint,"--input","-","--silent"],input=json.dumps({"body":notes}).encode(),check=True)
           PY

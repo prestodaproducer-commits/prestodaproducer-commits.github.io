@@ -1,5 +1,7 @@
 # Session Deck Beta 1
 
+![Session Deck Amber Showcase — promotional artwork by Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-amber-showcase.jpg)
+
 Installation, user and developer manual · 1.1.0-beta.1 · 30 December 2026
 
 Black Eclipse Software LLC · Steam Deck LCD / Windows 11 x64
@@ -532,6 +534,6 @@ Follow RecordPage.cs, LabCapture.cs and TakeRecovery.cs for capture and recovery
 
 ### Share a change or return to the official release
 
-Run both commands in O. Check the diff, remove personal paths and use original test material. Submit a focused patch through the contribution route, with reproduction steps and test scope. MIT permits commercial and noncommercial forks, closed modifications and redistributed builds. Include the copyright and MIT permission notice with copies or substantial portions. Retain all applicable third-party notices. Keep official artwork separate and identify the independent publisher. Ship only intended outputs, never the entire working folder or caches.
+Run both commands in O. Follow the [community packaging guide](https://github.com/prestodaproducer-commits/session-deck/blob/main/BUILD.md) to generate the ZIP and checksums. Check the diff, remove personal paths and use original test material. Submit a focused patch through the contribution route, with reproduction steps and test scope. MIT permits commercial and noncommercial forks, closed modifications and redistributed builds. Include the copyright and MIT permission notice with copies or substantial portions. Retain all applicable third-party notices. Keep official artwork separate and identify the independent publisher. Ship only intended outputs, never the entire working folder or caches.
 
 To return, save projects separately and exit the mod. If installed, remove it with its matching unofficial setup. Preserve its Data directory. Start the official shortcut or reinstall using F. Restore only a verified, compatible official backup as described in J. Avoid overwriting official settings with fork data.
