@@ -10,6 +10,8 @@ Thank you for your patience and support.
 
 — Black Eclipse Software LLC
 
+[Code signing policy](https://github.com/prestodaproducer-commits/session-deck/blob/main/SIGNING.md) · [Privacy policy](https://github.com/prestodaproducer-commits/session-deck/blob/main/SIGNING.md#privacy-policy)
+
 ---
 
 # Black Eclipse Software · Session Deck Beta 4
