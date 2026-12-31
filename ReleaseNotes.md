@@ -1,3 +1,17 @@
+# Session Deck — Temporary Beta Download Suspension
+
+During additional installation testing on a clean Windows 11 environment, Microsoft Defender flagged the Session Deck launcher. We are investigating whether this is a false positive or an underlying security issue.
+
+As a precaution, beta downloads have been temporarily suspended. Existing beta users should refrain from running affected versions until the investigation is complete.
+
+Session Deck remains an open-source project, and development is continuing. Downloads will resume once the security issue has been resolved and verified.
+
+Thank you for your patience and support.
+
+— Black Eclipse Software LLC
+
+---
+
 # Session Deck 1.1.0-beta.4 · Discovery and optional migration
 
 ![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-release.jpg)
@@ -14,7 +28,7 @@ Launch independently installed DAWs and standalone instruments, browse Install C
 
 Black Eclipse Software LLC · Windows 11 x64 · .NET Framework 4.8 · unsigned public beta
 
-[Download the ZIP](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/Session-Deck-Beta-4.zip) · [SHA-256 file](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · [Source](https://github.com/prestodaproducer-commits/session-deck/tree/v1.1.0-beta.4) · [Previous release](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3)
+[Download the ZIP](https://prestodaproducer-commits.github.io/install.html#suspension) · [SHA-256 file](https://prestodaproducer-commits.github.io/install.html#suspension) · [Source](https://github.com/prestodaproducer-commits/session-deck/tree/v1.1.0-beta.4) · [Previous release](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3)
 
 Optional first-run discovery finds supported music apps, plug-in candidates and verified FM-1 runtimes. Choose sample and firmware folders yourself. Import compatible settings, projects and the Library index from an earlier public beta with a recoverable backup.
 

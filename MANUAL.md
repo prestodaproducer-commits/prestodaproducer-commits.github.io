@@ -1,3 +1,17 @@
+# Session Deck — Temporary Beta Download Suspension
+
+During additional installation testing on a clean Windows 11 environment, Microsoft Defender flagged the Session Deck launcher. We are investigating whether this is a false positive or an underlying security issue.
+
+As a precaution, beta downloads have been temporarily suspended. Existing beta users should refrain from running affected versions until the investigation is complete.
+
+Session Deck remains an open-source project, and development is continuing. Downloads will resume once the security issue has been resolved and verified.
+
+Thank you for your patience and support.
+
+— Black Eclipse Software LLC
+
+---
+
 # Session Deck Beta 4
 
 ![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-studio.jpg)
@@ -166,7 +180,7 @@ Open the [official website](https://prestodaproducer-commits.github.io/) and cho
 
 Use only the official Session Deck Beta 4 release page published by Black Eclipse Software LLC at [GitHub Releases](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.4).
 
-Download [Session-Deck-Beta-4.zip](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/Session-Deck-Beta-4.zip) and [SHA256SUMS.txt](https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/SHA256SUMS.txt). Avoid reposted installers and third-party mirrors. Open PowerShell in the download folder. Run the following command and compare all 64 characters with the ZIP line from that trusted source. A checksum detects differences. A checksum supplied only by an unknown sender cannot establish publisher identity.
+Download [Session-Deck-Beta-4.zip](https://prestodaproducer-commits.github.io/install.html#suspension) and [SHA256SUMS.txt](https://prestodaproducer-commits.github.io/install.html#suspension). Avoid reposted installers and third-party mirrors. Open PowerShell in the download folder. Run the following command and compare all 64 characters with the ZIP line from that trusted source. A checksum detects differences. A checksum supplied only by an unknown sender cannot establish publisher identity.
 
     Get-FileHash -Algorithm SHA256 -LiteralPath '.\Session-Deck-Beta-4.zip'
 

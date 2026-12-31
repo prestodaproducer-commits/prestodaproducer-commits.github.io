@@ -3,10 +3,12 @@
   "tag": "v1.1.0-beta.4",
   "revision": "6c1744fa26512dfc37b5a04fd046d3a25b296f18",
   "date": "2026-12-30",
-  "release": "https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.4",
-  "download": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/Session-Deck-Beta-4.zip",
-  "checksums": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/SHA256SUMS.txt",
-  "notes": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.4/RELEASE-NOTES.md",
+  "release": null,
+  "download": null,
+  "checksums": null,
+  "notes": null,
   "sha256": "FAEFDD4EBA170411507F86C9338C85812E6D69C910131332F8A4E8F5FEAC9B48",
-  "installerSha256": "5727ADCA6EF1312816A3B0B5087CC8B977A04D75FF1C91FFBA1EC65F0E244588"
+  "installerSha256": "5727ADCA6EF1312816A3B0B5087CC8B977A04D75FF1C91FFBA1EC65F0E244588",
+  "distribution": "suspended",
+  "notice": "https://prestodaproducer-commits.github.io/install.html#suspension"
 }
