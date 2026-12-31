@@ -41,7 +41,7 @@ assert tag == 'v' + release['version'] and re.fullmatch(r'v\d+\.\d+\.\d+(?:-beta
 assert re.fullmatch('[0-9a-f]{40}', release['revision'])
 assert release['distribution'] == 'suspended'
 assert all(release[k] is None for k in ('release','download','checksums','notes'))
-for path in [*(p for p in Path('.').glob('*.html') if p.name != 'manual.html'),Path('README.md'),Path('MANUAL.md'),Path('ReleaseNotes.md')]:
+for path in [*Path('.').glob('*.html'),Path('README.md'),Path('MANUAL.md'),Path('ReleaseNotes.md')]:
     body = path.read_text(encoding='utf-8')
     assert 'Session Deck — Temporary Beta Download Suspension' in body, path
     assert '/releases/download/' not in body, path
