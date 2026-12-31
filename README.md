@@ -1,3 +1,17 @@
+# Session Deck — Temporary Beta Download Suspension
+
+During additional installation testing on a clean Windows 11 environment, Microsoft Defender flagged the Session Deck launcher. We are investigating whether this is a false positive or an underlying security issue.
+
+As a precaution, beta downloads have been temporarily suspended. Existing beta users should refrain from running affected versions until the investigation is complete.
+
+Session Deck remains an open-source project, and development is continuing. Downloads will resume once the security issue has been resolved and verified.
+
+Thank you for your patience and support.
+
+— Black Eclipse Software LLC
+
+---
+
 # Black Eclipse Software · Session Deck Beta 4
 
 ![Session Deck • Home, plug-in discovery, FM-1 setup and Sample Lab • Black Eclipse Software LLC](https://prestodaproducer-commits.github.io/assets/branding/session-deck-readme.jpg)
@@ -15,7 +29,7 @@ Open an installed DAW from Home, or choose a standalone instrument in Instrument
 
 Keep your own DAW. Windows, third-party apps, plug-ins, runtimes and firmware are separate. Discovery cannot guarantee compatibility.
 
-[Download and verify](https://prestodaproducer-commits.github.io/install.html#download) · [Tour the workspaces](https://prestodaproducer-commits.github.io/session-deck.html#screenshots) · [Read the manual](https://prestodaproducer-commits.github.io/manual.html)
+[Download suspension](https://prestodaproducer-commits.github.io/install.html#download) · [Tour the workspaces](https://prestodaproducer-commits.github.io/session-deck.html#screenshots) · [Read the manual](https://prestodaproducer-commits.github.io/manual.html)
 
 **[Join the Session Deck Facebook group](https://www.facebook.com/groups/1400693771946377)** to share music, setups and tutorials, ask questions or suggest a workflow. Use [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) for technical help, modding and development.
 
@@ -25,8 +39,8 @@ Keep your own DAW. Windows, third-party apps, plug-ins, runtimes and firmware ar
 
 [GitHub Discussions](https://github.com/prestodaproducer-commits/session-deck/discussions) · [Report a bug](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/prestodaproducer-commits/session-deck/issues/new?template=feature_request.yml) · [Support](https://prestodaproducer-commits.github.io/support.html) · [Security](https://github.com/prestodaproducer-commits/session-deck/blob/main/SECURITY.md)
 
-This repository publishes the website and preserves the original release downloads. Review [Windows requirements and data loss](https://prestodaproducer-commits.github.io/install.html) before downloading. Eligible software is now [MIT licensed](TRANSITION.md). Original artwork and brand identifiers remain [reserved](BRANDING.md).
+This repository publishes the website and preserves the original release history. Review [Windows requirements and data loss](https://prestodaproducer-commits.github.io/install.html) before downloading. Eligible software is now [MIT licensed](TRANSITION.md). Original artwork and brand identifiers remain [reserved](BRANDING.md).
 
-[Current release](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.4) · [Download and verify](install.html#download) · [Beta 3 archive](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.3) · [Beta 2 archive](https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.2) · [Beta 1 archive](https://github.com/prestodaproducer-commits/prestodaproducer-commits.github.io/releases/tag/session-deck-v1.1.0-beta.1)
+**Betas 1–4 are on hold. Do not install or run these versions.**
 
 Optional first-run discovery finds supported music apps, plug-in candidates and verified FM-1 runtimes. Choose sample and firmware folders yourself. Import compatible settings, projects and the Library index from an earlier public beta with a recoverable backup. [Read the import and recovery guide](https://github.com/prestodaproducer-commits/session-deck/blob/v1.1.0-beta.4/docs/DISCOVERY.md).
