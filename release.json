@@ -1,14 +1,15 @@
 {
-  "version": "1.1.0-beta.4",
-  "tag": "v1.1.0-beta.4",
-  "revision": "6c1744fa26512dfc37b5a04fd046d3a25b296f18",
-  "date": "2026-12-30",
-  "release": null,
-  "download": null,
-  "checksums": null,
-  "notes": null,
-  "sha256": "FAEFDD4EBA170411507F86C9338C85812E6D69C910131332F8A4E8F5FEAC9B48",
-  "installerSha256": "5727ADCA6EF1312816A3B0B5087CC8B977A04D75FF1C91FFBA1EC65F0E244588",
-  "distribution": "suspended",
-  "notice": "https://prestodaproducer-commits.github.io/install.html#suspension"
+  "version": "1.1.0-beta.5",
+  "tag": "v1.1.0-beta.5",
+  "revision": "6dfe305fb2bcdf9550cd8320b70b86b2d4478a8e",
+  "date": "2026-12-31",
+  "release": "https://github.com/prestodaproducer-commits/session-deck/releases/tag/v1.1.0-beta.5",
+  "download": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.5/Session-Deck-Beta-5.zip",
+  "checksums": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.5/SHA256SUMS.txt",
+  "notes": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.5/RELEASE-NOTES.md",
+  "manifest": "https://github.com/prestodaproducer-commits/session-deck/releases/download/v1.1.0-beta.5/build-manifest.json",
+  "sha256": "67C30AE10DD00A3B29D531D38F373904896F82CEB3D93E9D3EC514E17EA925C8",
+  "installerSha256": "DF5D351F6BF5B0ED3FA45225051BF4E6CFD72E83F61D53CDB6148D4CCC05E56F",
+  "distribution": "prerelease",
+  "updater": false
 }

@@ -1,8 +1,16 @@
 # Session Deck changelog
 
-## Unreleased
+## 1.1.0-beta.5 · 31 December 2026
 
-No further release announced.
+Beta 5 verifies the optional FM-1 catalog helper, checks freshly extracted build tools and recognizes trusted Beta 4 backups for migration. Sample Lab remains integrated. Automatic updates remain disabled.
+
+Microsoft Defender detected the Beta 4 launcher. The reason remains unknown. Beta 5 passed 95 checks and protected Windows 11 installation, recovery and reboot tests. Defender recorded no threats in the test. SmartScreen showed an unknown publisher. Both executables are unsigned. Checksums cannot authenticate a publisher.
+
+[Download and verify](install.html#download)
+
+## Withdrawn releases
+
+Beta 5 is available. Keep Betas 1–4 closed. Never restore quarantined files or weaken Windows protections. Earlier instructions are historical only.
 
 ## 1.1.0-beta.4 · Discovery and optional migration · 30 December 2026
 

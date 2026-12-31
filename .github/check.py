@@ -39,19 +39,27 @@ release = json.loads(Path('release.json').read_text(encoding='utf-8'))
 tag = release['tag']
 assert tag == 'v' + release['version'] and re.fullmatch(r'v\d+\.\d+\.\d+(?:-beta\.\d+)?', tag)
 assert re.fullmatch('[0-9a-f]{40}', release['revision'])
-assert release['distribution'] == 'suspended'
-assert all(release[k] is None for k in ('release','download','checksums','notes'))
-for path in [*Path('.').glob('*.html'),Path('README.md'),Path('MANUAL.md'),Path('ReleaseNotes.md')]:
-    body = path.read_text(encoding='utf-8')
-    assert 'Session Deck — Temporary Beta Download Suspension' in body, path
-    assert '/releases/download/' not in body, path
-    if path.suffix == '.html':
-        assert 'suspension' in ids[path], path
-for name in ['install.html','manual.html','MANUAL.md','ReleaseNotes.md']:
+assert release['distribution']=='prerelease' and release['updater'] is False
+assert 'Archived notice' in Path('install.html').read_text(encoding='utf-8')
+repo = 'https://github.com/prestodaproducer-commits/session-deck/releases/'
+assert release['release'] == repo + 'tag/' + tag
+assets = repo + 'download/' + tag + '/'
+assert release['download'].startswith(assets + 'Session-Deck-') and release['download'].endswith('.zip')
+assert release['checksums'] == assets + 'SHA256SUMS.txt'
+assert release['manifest']==assets+'build-manifest.json' and release['notes']==assets+'RELEASE-NOTES.md'
+for page,href in links:
+    if '/releases/download/' in href:
+        assert href in [release[k] for k in ['manifest','notes','checksums','download']], (page,href)
+for name in ['index.html' ,'session-deck.html','install.html','support.html','modding.html',
+             'manual.html','MANUAL.md','changelog.html','CHANGELOG.md','ReleaseNotes.md']:
     page = Path(name).read_text(encoding='utf-8')
     assert release['version'] in page, name
-    for key in ['sha256','installerSha256']:
-        assert release[key] in page, (name,key)
+    if name in ('install.html','manual.html','MANUAL.md','ReleaseNotes.md'):
+        for key in ['download','checksums','sha256','installerSha256']:
+            assert release[key] in page, (name,key)
+        if name == 'install.html':
+            button = page.split('id="download"',1)[1].split('</section>',1)[0]
+            assert 'class="primary" href="' + release['download'] + '"' in button
 for field in ['sha256','installerSha256']:
     assert re.fullmatch('[A-F0-9]{64}',release[field])
 print('Release metadata consistent', tag)
